@@ -1,7 +1,10 @@
-This page will contain links to skins, prototypes and other forms of specification agreed upon by IG, EGG and / or steering committees
+This page will contain links to skins, prototypes and other forms of specification agreed upon by IG, EGG and / or steering committees.
 
-Proposed [Changes](https://docs.google.com/presentation/d/1gS9zp-nsDggTv5W4R8WaOaCmGNdw9tKzDh1t10OK6bw/edit) to the BRCA Exchange web portal, Jan 7, 2016
+Please address any feedback to any material in the google doc itself as a comment.
 
-Proposed [Wire Frames](https://docs.google.com/presentation/d/1rJ0_1Cpl9ePovhFm7ZsAjxQLsqI9AH8RqH-VksW3sVY/edit#slide=id.p) for the BRCA Exchange Community Space (formerly Faculty Pages), Feb 4, 2016
-
-[Proposal](https://docs.google.com/presentation/d/1G6WIZPgjZ5hgCjMAzBriSMAWusWzV8HPtpUVpIFhsCo/edit#slide=id.p) for a user upload interface.
+| Date          | What was prototyped           | Link  |
+| ------------- |-------------------------------|-------|
+| Feb 24, 2016   | Statement of Work for contractor | [Link](https://docs.google.com/document/d/1K1ku_tc8DTHO0BjrCsgQZFHHiZDJYV61wYU3lYQCmFg) |
+| Feb 16, 2016   | Wire Frames of Community Space (formerly Faculty Pages) | [Link](https://docs.google.com/presentation/d/1Jdf4cNoAAGC9-XlqU3dsXHib8S3CDdE6TWPZkqCGqpM) |
+| Feb 4, 2016   | Wire Frames of User Upload interface | [Link](https://docs.google.com/presentation/d/1G6WIZPgjZ5hgCjMAzBriSMAWusWzV8HPtpUVpIFhsCo) |
+| Jan 7, 2016   | Wire Frames of Research Pages, Details Pages, and UI for Pseudonym searching | [Link](https://docs.google.com/presentation/d/1gS9zp-nsDggTv5W4R8WaOaCmGNdw9tKzDh1t10OK6bw) |
