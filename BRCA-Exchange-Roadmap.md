@@ -1,22 +1,25 @@
-This section links to material on the changes and new functionality planned for BRCA Exchange development.  This is divided into the following phases:
+This section links to material on the changes and new functionality planned for BRCA Exchange development.
+
+This page is updated quarterly. To get the most recent roadmap, please see our [Waffleboard](https://waffle.io/bd2kgenomics/brca).
 
 * Tier 1 and 2 Cleanup
-    * Automated Data Pipeline
+    * [Automated Data Pipeline](https://github.com/BD2KGenomics/brca-pipeline/issues/132)
+    * [Automated Website Deployment](https://github.com/BD2KGenomics/brca-website/issues/101)
     * Automated Selenium Testing for website
     * Refinement of Variant Details page
-    * Small edits to Community Space page (Register + login links)
-    * Small edits to menu (Entry into Research space, 'More' menu)
-    * Small bugs ('g' searching and home links in footer)
+    * [Small edits to Community Space page (Register + login links)](https://github.com/BD2KGenomics/brca-website/issues/105)
+    * Small edits to menu ([Entry into Research space, 'More' menu](https://github.com/BD2KGenomics/brca-website/issues/103))
+    * Small bugs ('g' searching and [home links in footer](https://github.com/BD2KGenomics/brca-website/issues/109))
 
 * Tier 2 major enhancements
     * Expansion of the Community Space
-        * Email notification and password recovery
-        * Map showing location of all community members
-        * Search community members
+        * [Email notification and password recovery](https://github.com/BD2KGenomics/brca-website/issues/114)
+        * [Map showing location of all community members](https://github.com/BD2KGenomics/brca-website/issues/105)
+        * [Search community members](https://github.com/BD2KGenomics/brca-website/issues/105)
     * Expand search functionality by incorporating Reece Hart's HGVS library
-    * Offer old versions of the data
-    * Infographic showing data sources
-    * New data for variant curation and calculation of posteriors
+    * [Version data](https://github.com/BD2KGenomics/brca-pipeline/issues/153) and [give website to access it](https://github.com/BD2KGenomics/brca-website/issues/99)
+    * [Infographic showing data sources](https://github.com/BD2KGenomics/brca-website/issues/113)
+    * New data for variant curation and [predicting truncating variants](https://github.com/BD2KGenomics/brca-website/issues/102)
 
 * Tier 3
     * [User upload](https://docs.google.com/presentation/d/1G6WIZPgjZ5hgCjMAzBriSMAWusWzV8HPtpUVpIFhsCo) (last updated Feb 3, 2016)
