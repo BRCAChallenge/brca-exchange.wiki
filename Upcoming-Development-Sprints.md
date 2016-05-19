@@ -22,7 +22,8 @@
 - Web development resources
 
 **Features**
-- Storage and organization of archival versions of the data, together with archival data schemas.
+- Change the form of the Default View / Research Pages toggle
+- Storage and organization of archival versions of the data, together with archival data schemas
 - Addition of a page providing access to archival data and schemas
 - Addition of a video introducing users to the basic functionality of the site
 - Addition of priors on truncating variants
