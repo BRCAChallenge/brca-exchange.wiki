@@ -11,3 +11,14 @@ Note that this list is incomplete: there may or may not have been calls before, 
 | Feb 4, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1cF2bYn7t0ewuTig1RaFdm94_Vmoj2wbp7j5MpRN7Vlc) |
 | Jan 21, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1xnY28j9Ff7MDTwwSkT9ytO063ZrBxAnR4z8PuE8nHTc) |
 | Jan 7, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1BQgxXx3ZHb1tNWan42ynYObIljoGj99R9EkE3fnyjus) |
+| Nov 19, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1vz8UcQ7piyoRKMYZnvHpnLJ48JBQH0HDw4z8vpMRhWA) |
+| Nov 12, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1vz8UcQ7piyoRKMYZnvHpnLJ48JBQH0HDw4z8vpMRhWA) |
+| Nov 5, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1iJ50q06_UO15JRKI9xZiX2OwNBZ0eUvfOYEC3S0PGsU) |
+| Sep 17, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1AGjOxuro9RvxjPjDe0LwsyZExf3uNnCW7HmrfRhVswk) |
+| Sep 3, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1g-XGCZtJC8jvoodqdjUzLKZIR6tB-AijO4t2NA3xQmM) |
+| Jul 16, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1ypgXhg-PqOouMVwjI9bF1bzyupmh8wKy6e_XGrbrxLo) |
+| Jul 2, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1rgXFZTRqJmr7SbeABevhDz6ybUaptsyi-z6UW0IIuVk) |
+| Jun 4, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1AVqgc7a-uzSzg1vf3X6j_ndkAIBAcaPzKmEJ3uvsAuU) |
+| May 28, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1fNhH6zbvDVHxfYy3HVVHwpaetKaMt21hmksREVn_jQo) |
+| May 14, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/18ofRmcPEWThVLddC3etQ2B42rLLA1FKrQg4w2R3-iMw) |
+| May 7, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1pNVH19nU2sMO6_jUlMDMEg8ZRlpTSPN7zcJKboykpYc) |
