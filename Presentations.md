@@ -4,3 +4,4 @@ This page will contain links to presentations on BRCA Exchange, to be shared for
 | ------------- |-------------------------------|-------|
 | May 12, 2016   | Presentation by Melissa Cline to the UCSC BD2K Scientific Advisory Board on BRCA Exchange and ACGI | [Link] (https://docs.google.com/presentation/d/1kDMh1aOXxXUHODMoiG8LU3A_MkGWlWgU9zpFksassnY/edit#slide=id.g13f0202f18_2_0) |
 | Dec 10, 2015   | Project Plan by Sir John Burn and Stephen Chanock, presented at Jan 7, 2016 EGG Call by Gunnar | [Link](https://docs.google.com/presentation/d/1x6sLq-eyLuY266nCwHHV4dTSR31d6rF5IqcPT9Ia8AY) |
+| Oct 8, 2015   | Plans for the website presented to the Steering Committee | [Link](https://drive.google.com/file/d/0BxyiqT69qaQxVlN6YUVlaGtHSUE) |
