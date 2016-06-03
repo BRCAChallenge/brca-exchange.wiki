@@ -19,8 +19,8 @@ Note that this list is incomplete: there may or may not have been calls before, 
 | Sep 3, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1g-XGCZtJC8jvoodqdjUzLKZIR6tB-AijO4t2NA3xQmM) |
 | Jul 16, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1ypgXhg-PqOouMVwjI9bF1bzyupmh8wKy6e_XGrbrxLo) |
 | Jul 2, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1rgXFZTRqJmr7SbeABevhDz6ybUaptsyi-z6UW0IIuVk) |
-| Jun 12, 2015   | Paris UNESCO meeting | [Link1](https://drive.google.com/file/d/0BxyiqT69qaQxNnVIbG42cTEzSms) [Link2](https://drive.google.com/file/d/0BxyiqT69qaQxTUx4VkNYbW0ycjQ) |
-| Jun 9, 2015   | Cancer Project Leiden | [Link1](hhttps://drive.google.com/file/d/0BxyiqT69qaQxS3VOaVktRVhlcEk) [Link2](https://drive.google.com/file/d/0BxyiqT69qaQxOXBEV3d3QklVWk0) [Link3](https://docs.google.com/presentation/d/1MwsFAnDZi0qA54vUprD0Plsiis5i6t6TfU3MNBvRXCg) |
+| Jun 12, 2015   | Paris UNESCO meeting | [Link 1](https://drive.google.com/file/d/0BxyiqT69qaQxNnVIbG42cTEzSms) [Link 2](https://drive.google.com/file/d/0BxyiqT69qaQxTUx4VkNYbW0ycjQ) |
+| Jun 9, 2015   | Cancer Project Leiden | [Link 1](https://drive.google.com/file/d/0BxyiqT69qaQxS3VOaVktRVhlcEk) [Link 2](https://drive.google.com/file/d/0BxyiqT69qaQxOXBEV3d3QklVWk0) [Link 3](https://docs.google.com/presentation/d/1MwsFAnDZi0qA54vUprD0Plsiis5i6t6TfU3MNBvRXCg) |
 | Jun 4, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1AVqgc7a-uzSzg1vf3X6j_ndkAIBAcaPzKmEJ3uvsAuU) |
 | May 28, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1fNhH6zbvDVHxfYy3HVVHwpaetKaMt21hmksREVn_jQo) |
 | May 21, 2015   | EGG Call | [Link (notes only)](https://drive.google.com/file/d/0B-tOVGZbClSxaGJIaUN2Y3JBYjQ) |
