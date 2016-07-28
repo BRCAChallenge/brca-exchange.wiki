@@ -1,10 +1,6 @@
-## Release 1.01
+## Tier 1 Cleanup
 
 **Goals:** Address urgent changes concerning the fields displayed on the public-facing portal, update the underlying data.
-
-**Requirements**
-- Creation of wire frames detailing all changes to the user interface
-- Consensus on said changes.
 
 **Features**
 - Add requested columns to the Variant Details page in the public-facing view.
@@ -13,6 +9,24 @@
 - Update the data to the latest version of all sources.
 - Automate the data processing pipeline.
 - Transfer of the DNS registry of BRCA Exchange to UCSC, held in trust for GA4GH
+
+## Community Pages Release 1.0
+
+**Goals:** Release a fully-featured version of the Community Pages
+
+**Features**
+ - A world map showing the geographic locations of the community members
+ - Ability for users to register their accounts and log in to change account information
+ - Automated email notification when users create new accounts
+ - Password recovery
+
+## Versioning Release 1.0 
+
+** Goals:** Add an interface to download previous versions of data, with release notes to indicate changes
+
+**Features**
+ - A registry of download links for previous data versions
+
 
 ## Release 1.02
 
