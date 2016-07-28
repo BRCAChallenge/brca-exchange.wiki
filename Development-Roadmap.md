@@ -11,7 +11,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
     * Small edits to menu ([Entry into Research space, 'More' menu](https://github.com/BD2KGenomics/brca-website/issues/103))
     * Small bugs ('g' searching and [home links in footer](https://github.com/BD2KGenomics/brca-website/issues/109))
 
-* Tier 2 major enhancements
+* Tier 2 enhancements
     * Expansion of the Community Space
         * [Email notification and password recovery](https://github.com/BD2KGenomics/brca-website/issues/114)
         * [Map showing location of all community members](https://github.com/BD2KGenomics/brca-website/issues/105)
