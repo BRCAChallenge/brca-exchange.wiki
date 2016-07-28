@@ -2,7 +2,7 @@ This section links to material on the changes and new functionality planned for 
 
 This page is updated quarterly. To get the most recent roadmap, please see our [Waffleboard](https://waffle.io/bd2kgenomics/brca).
 
-* Tier 1 and 2 Cleanup
+* Tier 1 Cleanup
     * [Automated Data Pipeline](https://github.com/BD2KGenomics/brca-pipeline/issues/132)
     * [Import new ENIGMA data](https://github.com/BD2KGenomics/brca-pipeline/issues/162)
     * [Automated Website Deployment](https://github.com/BD2KGenomics/brca-website/issues/101)
