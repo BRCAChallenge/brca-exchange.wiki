@@ -2,7 +2,7 @@ This section links to material on the changes and new functionality planned for 
 
 This page is updated quarterly. To get the most recent roadmap, please see our [Waffleboard](https://waffle.io/bd2kgenomics/brca).
 
-* Tier 1 Cleanup
+* Tier 1 Cleanup 
     * [Automated Data Pipeline](https://github.com/BD2KGenomics/brca-pipeline/issues/132)
     * [Import new ENIGMA data](https://github.com/BD2KGenomics/brca-pipeline/issues/162)
     * [Automated Website Deployment](https://github.com/BD2KGenomics/brca-website/issues/101)
@@ -10,6 +10,10 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
     * [Small edits to Community Space page (Register + login links)](https://github.com/BD2KGenomics/brca-website/issues/105)
     * Small edits to menu ([Entry into Research space, 'More' menu](https://github.com/BD2KGenomics/brca-website/issues/103))
     * Small bugs ('g' searching and [home links in footer](https://github.com/BD2KGenomics/brca-website/issues/109))
+
+* Community Pages Release 1.0
+
+* Versioning Release 1.0
 
 * Tier 2 enhancements
     * Expansion of the Community Space
