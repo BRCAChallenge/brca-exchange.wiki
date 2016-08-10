@@ -14,7 +14,7 @@
 
 **Goals:** Release a fully-featured version of the Community Pages
 
-**Target Date:** August 8, 2016
+**Target Date:** August 22, 2016
 
 **Features**
  - A world map showing the geographic locations of the community members
