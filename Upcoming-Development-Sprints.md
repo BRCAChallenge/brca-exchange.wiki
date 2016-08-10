@@ -1,3 +1,10 @@
+This page describes the timing of the upcoming releases to the BRCA Exchange data and portal.  In accordance to the [development process](https://docs.google.com/document/d/1TMKGp3b_LXxTAGSLbxXwPqGbCibZgY7DA6hU_CuTNRs/edit?usp=sharing), the software development proceeds in specific stages of: 
+ * first prototyping new functionality with wireframes or software prototypes
+ * then soliciting feedback on those prototypes from the larger BRCA Exchange community, and updating the prototypes and wireframes accordingly
+ * next developing software to implement the functionality prototyped, 
+ * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
+
+
 ## Tier 1 Cleanup
 
 **Goals:** Address urgent changes concerning the fields displayed on the public-facing portal, update the underlying data.
