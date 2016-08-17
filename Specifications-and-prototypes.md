@@ -4,7 +4,7 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Link  |
 | ------------- |-------------------------------|--------|-------|
-| May 27, 2016   | Wireframes of 'Expert Reviewed' section of the website | Implementation underway | [Link](https://docs.google.com/presentation/d/1VuWmLXl39fJYqlYn0mStoPkUDeKzIcYhO8kZOcG1wXM) |
+| May 27, 2016   | Wireframes of 'Expert Reviewed' section of the website | Released to Beta | [Link](https://docs.google.com/presentation/d/1VuWmLXl39fJYqlYn0mStoPkUDeKzIcYhO8kZOcG1wXM) |
 | Feb 16, 2016   | Wire Frames of Community Space (formerly Faculty Pages) | Pending approval | [Link](https://docs.google.com/presentation/d/1rJ0_1Cpl9ePovhFm7ZsAjxQLsqI9AH8RqH-VksW3sVY) |
 | Jul 6, 2016   | Wireframes of Versioning | Soliciting input | [Link](https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0) |
 | Feb 4, 2016   | Wire Frames of User Upload interface | Soliciting input | [Link](https://docs.google.com/presentation/d/1G6WIZPgjZ5hgCjMAzBriSMAWusWzV8HPtpUVpIFhsCo) |
