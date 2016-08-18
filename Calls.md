@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Link  |
 | ------------- |-------------------------------|-------|
+| August 18, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1YXAYwQ6155SSPta5FNzL-asJtNc_9kzZO-omqpjb8uw/edit?usp=sharing)
 | August 4, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1B0SBFexDFmCT2PlBuM7uFL6HB4ONBpDfzeK-Jm-VG4k/edit?usp=sharing) 
 | July 21, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/10BRLlBkQsyxa3ySZAqnOKTBrzuH-a_oDCrAwPsBY9ls/)
 | July 7, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/17OAXMYS4pzDeux-ES6Q1FE9jjG_u4J3oKj8dFHNOaU4)
