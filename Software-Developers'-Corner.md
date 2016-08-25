@@ -1,0 +1,1 @@
+Aug 25, 2016: [this document](https://docs.google.com/document/d/1jNczuWu0rh4Snftoq4NOVuFMjad4vjRNxLvtVl9C2CQ/edit?usp=sharing) outlines changes between the old (Release 1.0) and new (Release 2.2) data
