@@ -37,7 +37,7 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
 **Goals:** Add an interface to download previous versions of data, and view changes from previous versions.
 
 **Features**
- - An interface to allow users to download previous versions of the download data, implementing the [Versioning wireframes])https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0/edit).
+ - An interface to allow users to download previous versions of the download data, implementing the [Versioning wireframes](https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0/edit).
  - Release notes outlining what major changes have been made to the variant data since the previous release, and showing the provenance of that data.
  - The ability for users to drill down on a specific variant and see what has changed for that variant.
  - Updated data
