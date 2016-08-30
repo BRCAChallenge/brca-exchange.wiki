@@ -4,18 +4,8 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * next developing software to implement the functionality prototyped, 
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
+# Upcoming Development Sprints
 
-## Tier 1 Cleanup
-
-**Goals:** Address urgent changes concerning the fields displayed on the public-facing portal, update the underlying data.
-
-**Target Date:** August 8, 2016
-
-**Features**
-- Add requested columns to the Variant Details page in the public-facing view.
-- Rename the "Default View" and "Research Pages" buttons.
-- Address other text changes as requested.
-- Update the data to the latest version of all sources.
 
 ## Community Pages Release 1.0
 
@@ -51,3 +41,16 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
 
 **Features:**
 
+
+# Completed Development Sprints
+## Tier 1 Cleanup
+
+**Goals:** Address urgent changes concerning the fields displayed on the public-facing portal, update the underlying data.
+
+**Target Date:** August 8, 2016
+
+**Features**
+- Add requested columns to the Variant Details page in the public-facing view.
+- Rename the "Default View" and "Research Pages" buttons.
+- Address other text changes as requested.
+- Update the data to the latest version of all sources.
