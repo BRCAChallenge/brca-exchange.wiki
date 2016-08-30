@@ -1,3 +1,17 @@
+## Community Pages Release 1.0 Notes
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on Aug 30, 2016
+* Projected release to [production](http://brcaexchange.org) on Sept 6, 2016
+
+### Features
+* A world map showing the geographic locations of the community members
+* Ability for users to register their accounts and log in to change account information
+* Automated email notification when users create new accounts
+* Password recovery
+* Updated navigation bar at top of screen
+
+
 ## Tier 1 Cleanup Release Notes
 
 ### Timeline
