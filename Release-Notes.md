@@ -2,7 +2,7 @@
 
 ### Timeline
 * Released to [beta](http://brcaexchange.cloudapp.net) on Aug 18, 2016
-* Targeting a release to [production](http://brcaexchange.org) on Aug 29, 2016
+* Released to [production](http://brcaexchange.org) on Aug 29, 2016
 
 ### Features
 * Replaces the previous _Default Mode / Research Pages_ toggle on the menu bar with a new _Expert Reviewed / All Public Data_ toggle in the upper text box on the Variants page.
