@@ -10,6 +10,7 @@
 * Automated email notification when users create new accounts
 * Password recovery
 * Updated navigation bar at top of screen
+* For reference here is a link to the [wireframes](https://docs.google.com/presentation/d/1rJ0_1Cpl9ePovhFm7ZsAjxQLsqI9AH8RqH-VksW3sVY)
 
 
 ## Tier 1 Cleanup Release Notes
