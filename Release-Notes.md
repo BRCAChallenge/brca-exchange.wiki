@@ -2,7 +2,7 @@
 
 ### Timeline
 * Released to [beta](http://brcaexchange.cloudapp.net) on Aug 30, 2016
-* Projected release to [production](http://brcaexchange.org) on Sept 6, 2016
+* Projected release to [production](http://brcaexchange.org) on Sept 12, 2016
 
 ### Features
 * A world map showing the geographic locations of the community members
