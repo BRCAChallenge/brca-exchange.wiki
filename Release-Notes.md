@@ -1,8 +1,8 @@
 ## Versioning Release 1.0 Notes
 
 ### Timeline
-* Target release to [beta](http://brcaexchange.cloudapp.net) on October 7, 2016
-* Target release to [production](http://brcaexchange.org) on October 14, 2016
+* Target release to [beta](http://brcaexchange.cloudapp.net) on October 17, 2016
+* Target release to [production](http://brcaexchange.org) on November 1, 2016
 
 ### Features
 * An interface to allow users to download previous versions of the download data, implementing the Versioning 1.0 wireframes.
