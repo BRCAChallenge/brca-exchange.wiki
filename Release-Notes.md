@@ -1,7 +1,7 @@
 ## Versioning Release 1.0 Notes
 
 ### Timeline
-* Target release to [beta](http://brcaexchange.cloudapp.net) on October 17, 2016
+* Target release to [beta](http://brcaexchange.cloudapp.net:9001) on October 17, 2016
 * Target release to [production](http://brcaexchange.org) on November 1, 2016
 
 ### Features
