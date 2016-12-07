@@ -15,8 +15,6 @@ A number of structural variants (eg c.5641_5644delAAAT) appear to have incorrect
 
 User Interface:
 
-# Heading
-
 Searches that should return no search results are returning false positive search results instead.  We are looking into this.
 
 The Release Notes page shows that there were 11923 variants in Version 1.  The Version 1 data, currently up on brcaexchange.org, shows 13500 variants.  The same set of variants is present in both cases.  The difference in the number of variants reflects that some variants that previously should have been merged were not merged, due to a bug in the pipeline that has subsequently been fixed.  
@@ -39,5 +37,3 @@ Autocomplete was not working.  This has been fixed.
 While one can select subsets of variants, such as those that were deleted or those that have new classifications, it’s not apparent how to get back to the full set of variants (which one can do by clicking on the Variants link). This has been fixed with the addition of the Clear Release Filter button.
 
 The release notes are currently unformatted.  They will be formatted in a future release. They are now formatted.
-
-[Heading](Known-Issues#heading) 
