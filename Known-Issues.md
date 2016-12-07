@@ -1,3 +1,7 @@
+# Header1
+
+[[Link-name1|#Header1]]
+[Link-name2](#Header2)
 KNOWN ISSUES in beta test BRCA Exchange
 Last Updated: Nov 8, 2016
 
@@ -21,6 +25,8 @@ The Release Notes page shows that there were 11923 variants in Version 1.  The V
 
 In the latest release, we have addressed the following issues that were open in the previous beta test release.
 
+# Header2
+
 Performance:
 
 Database queries of the variant data had become slow.  This was causing the variant page to refresh slowly, and to respond to queries slowly. This has been fixed.
@@ -37,3 +43,8 @@ Autocomplete was not working.  This has been fixed.
 While one can select subsets of variants, such as those that were deleted or those that have new classifications, it’s not apparent how to get back to the full set of variants (which one can do by clicking on the Variants link). This has been fixed with the addition of the Clear Release Filter button.
 
 The release notes are currently unformatted.  They will be formatted in a future release. They are now formatted.
+
+
+
+[[Link-name1|#Header1]]
+[Link-name2](#Header2)
