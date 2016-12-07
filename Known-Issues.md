@@ -1,7 +1,5 @@
 KNOWN ISSUES in beta test BRCA Exchange
-Last Updated: Nov 8, 2016
-
-The BRCA Exchange beta site (brcaexchange.cloudapp.net) is available for a  second beta test period.  Once again, this is an opportunity to identify and address issues before we update the public site.
+Last Updated: Dec 7 , 2016
 
 To report new issues, please email brcaexchange@gmail.com.
 
@@ -13,6 +11,7 @@ One ENIGMA variant (c.671-245_671-244insAGG) appears in the Removed Variants lis
 
 A number of structural variants (eg c.5641_5644delAAAT) appear to have incorrect coordinate translations, and is off by one base.  We’re aware of this issue, which affects some but not all structural variants, and are looking into it.
 
+## The following are issues that are currently resolved 
 User Interface:
 
 Searches that should return no search results are returning false positive search results instead.  We are looking into this.
