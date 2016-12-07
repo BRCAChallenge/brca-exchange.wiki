@@ -37,6 +37,3 @@ Autocomplete was not working.  This has been fixed.
 While one can select subsets of variants, such as those that were deleted or those that have new classifications, it’s not apparent how to get back to the full set of variants (which one can do by clicking on the Variants link). This has been fixed with the addition of the Clear Release Filter button.
 
 The release notes are currently unformatted.  They will be formatted in a future release. They are now formatted.
-
-Testing
-[create an anchor](#anchors-in-markdown)
