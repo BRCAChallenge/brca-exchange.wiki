@@ -2,38 +2,39 @@ This page will contain notes from major calls.
 
 Note that this list is incomplete: there may or may not have been calls before, after or in between the calls listed here.
 
-| Date          | Call                          | Link  |
-| ------------- |-------------------------------|-------|
-| December 1, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1KhenjFdtGkhQ-8HtrwAUYrY6VBPLHs99SnsM3DC_ljo)
-| November 17, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1Rjh3Nrs_aeBtBZzBEVxyfr5yjyqxj0ouunHTz9okliw)
-| November 3, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1VshSNckaHQS0dchyVqnORadYAgANovyokN4dLXWC0zo)
-| October 6, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1GKufg0-fcLVG0ULK054E8XZgHBSYlMBijwtC5wO0f78/edit?usp=sharing)
-| September 15, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1Oki12lrLYReNR1x7iE4dbeP89-pDbSfAuuUj03fJQK0/edit?usp=sharing)
-| August 18, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1YXAYwQ6155SSPta5FNzL-asJtNc_9kzZO-omqpjb8uw/edit?usp=sharing)
-| August 4, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1B0SBFexDFmCT2PlBuM7uFL6HB4ONBpDfzeK-Jm-VG4k/edit?usp=sharing) 
-| July 21, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/10BRLlBkQsyxa3ySZAqnOKTBrzuH-a_oDCrAwPsBY9ls/)
-| July 7, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/17OAXMYS4pzDeux-ES6Q1FE9jjG_u4J3oKj8dFHNOaU4)
-| June 16, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1oXuCLSRy2aBLgz8-IwPUxA4bGJrD247L19npqjtaxRY)
-| May 19, 2016 | EGG Call | [Link](https://docs.google.com/presentation/d/1j1b4CUWyUBBc4ubABr4cdeB5x0LvnU9stx8JrKRquNU)
-| May 5, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1uWIkExkwvPAYG1qD_8nqlWZKP7LGJLzMOhorSLhkW9I) |
-| Apr 21, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1OD6H6p5cD55cwbvsPCZ6kxNqnU8L03E3AaSxi_8Rw94) |
-| Mar 17, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1Lf17ELeR1yx3j0yKxSZ9h96iWJWpvl5WM8FECAk9aQE) |
-| Mar 3, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1wBE641Pv_VRohEzhJJiMnjLdUqXa95A--guQNIymvXs) |
-| Feb 4, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1cF2bYn7t0ewuTig1RaFdm94_Vmoj2wbp7j5MpRN7Vlc) |
-| Jan 21, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1xnY28j9Ff7MDTwwSkT9ytO063ZrBxAnR4z8PuE8nHTc) |
-| Jan 7, 2016   | EGG Call | [Link](https://docs.google.com/presentation/d/1BQgxXx3ZHb1tNWan42ynYObIljoGj99R9EkE3fnyjus) |
-| Nov 19, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1vz8UcQ7piyoRKMYZnvHpnLJ48JBQH0HDw4z8vpMRhWA) |
-| Nov 16, 2015   | Steering Committee Call | [Link](https://docs.google.com/presentation/d/1thoPdqLcW7kTvbJmu2aDP0zPCjo5TtYdMWbVpaLAV_I) |
-| Nov 12, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1vz8UcQ7piyoRKMYZnvHpnLJ48JBQH0HDw4z8vpMRhWA) |
-| Nov 5, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1iJ50q06_UO15JRKI9xZiX2OwNBZ0eUvfOYEC3S0PGsU) |
-| Sep 17, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1AGjOxuro9RvxjPjDe0LwsyZExf3uNnCW7HmrfRhVswk) |
-| Sep 3, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1g-XGCZtJC8jvoodqdjUzLKZIR6tB-AijO4t2NA3xQmM) |
-| Jul 16, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1ypgXhg-PqOouMVwjI9bF1bzyupmh8wKy6e_XGrbrxLo) |
-| Jul 2, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1rgXFZTRqJmr7SbeABevhDz6ybUaptsyi-z6UW0IIuVk) |
-| Jun 12, 2015   | Paris UNESCO meeting | [Link 1](https://drive.google.com/file/d/0BxyiqT69qaQxNnVIbG42cTEzSms) [Link 2](https://drive.google.com/file/d/0BxyiqT69qaQxTUx4VkNYbW0ycjQ) |
-| Jun 9, 2015   | Cancer Project Leiden | [Link 1](https://drive.google.com/file/d/0BxyiqT69qaQxS3VOaVktRVhlcEk) [Link 2](https://drive.google.com/file/d/0BxyiqT69qaQxOXBEV3d3QklVWk0) [Link 3](https://docs.google.com/presentation/d/1MwsFAnDZi0qA54vUprD0Plsiis5i6t6TfU3MNBvRXCg) |
-| Jun 4, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1AVqgc7a-uzSzg1vf3X6j_ndkAIBAcaPzKmEJ3uvsAuU) |
-| May 28, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1fNhH6zbvDVHxfYy3HVVHwpaetKaMt21hmksREVn_jQo) |
-| May 21, 2015   | EGG Call | [Link (notes only)](https://drive.google.com/file/d/0B-tOVGZbClSxaGJIaUN2Y3JBYjQ) |
-| May 14, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/18ofRmcPEWThVLddC3etQ2B42rLLA1FKrQg4w2R3-iMw) |
-| May 7, 2015   | EGG Call | [Link](https://docs.google.com/presentation/d/1pNVH19nU2sMO6_jUlMDMEg8ZRlpTSPN7zcJKboykpYc) |
+| Date          | Call                          | Topics | Link  |
+| ------------- |-------------------------------|--------|-------|
+| December 15, 2016 | EGG Call | ClinGen Curator toolkit | [Link](https://docs.google.com/presentation/d/13dY5GvuPzI4CFBcNPgZSgl7oigRoqbka4ATg-xh-U9E/edit#slide=id.gcd9188853_0_0)
+| December 1, 2016 | EGG Call | Versioning 2.0, Mobile App | [Link](https://docs.google.com/presentation/d/1KhenjFdtGkhQ-8HtrwAUYrY6VBPLHs99SnsM3DC_ljo)
+| November 17, 2016 | EGG Call | MuPIT Collaboration Proposal | [Link](https://docs.google.com/presentation/d/1Rjh3Nrs_aeBtBZzBEVxyfr5yjyqxj0ouunHTz9okliw)
+| November 3, 2016 | EGG Call | Versioning 1.1 | [Link](https://docs.google.com/presentation/d/1VshSNckaHQS0dchyVqnORadYAgANovyokN4dLXWC0zo)
+| October 6, 2016 | EGG Call | Preprint on calibrated functional assays | [Link](https://docs.google.com/presentation/d/1GKufg0-fcLVG0ULK054E8XZgHBSYlMBijwtC5wO0f78/edit?usp=sharing)
+| September 15, 2016 | EGG Call | Versioning | [Link](https://docs.google.com/presentation/d/1Oki12lrLYReNR1x7iE4dbeP89-pDbSfAuuUj03fJQK0/edit?usp=sharing)
+| August 18, 2016 | EGG Call | Versioning | [Link](https://docs.google.com/presentation/d/1YXAYwQ6155SSPta5FNzL-asJtNc_9kzZO-omqpjb8uw/edit?usp=sharing)
+| August 4, 2016 | EGG Call | Community Space, BRCA Share | [Link](https://docs.google.com/presentation/d/1B0SBFexDFmCT2PlBuM7uFL6HB4ONBpDfzeK-Jm-VG4k/edit?usp=sharing) 
+| July 21, 2016 | EGG Call | Community Space, BRCA Share | [Link](https://docs.google.com/presentation/d/10BRLlBkQsyxa3ySZAqnOKTBrzuH-a_oDCrAwPsBY9ls/)
+| July 7, 2016 | EGG Call | Data Submission Policy, Family History Pilot| [Link](https://docs.google.com/presentation/d/17OAXMYS4pzDeux-ES6Q1FE9jjG_u4J3oKj8dFHNOaU4)
+| June 16, 2016 | EGG Call | Expert Reviewed Portal | [Link](https://docs.google.com/presentation/d/1oXuCLSRy2aBLgz8-IwPUxA4bGJrD247L19npqjtaxRY)
+| May 19, 2016 | EGG Call | BRCA Priors database, ENIGMA meeting | [Link](https://docs.google.com/presentation/d/1j1b4CUWyUBBc4ubABr4cdeB5x0LvnU9stx8JrKRquNU)
+| May 5, 2016   | EGG Call | BRCA Exchange Wiki | [Link](https://docs.google.com/presentation/d/1uWIkExkwvPAYG1qD_8nqlWZKP7LGJLzMOhorSLhkW9I) |
+| Apr 21, 2016   | EGG Call | Development priorities and goals | [Link](https://docs.google.com/presentation/d/1OD6H6p5cD55cwbvsPCZ6kxNqnU8L03E3AaSxi_8Rw94) |
+| Mar 17, 2016   | EGG Call | Splicing algorithm for truncating variants, Kyoto meeting planning | [Link](https://docs.google.com/presentation/d/1Lf17ELeR1yx3j0yKxSZ9h96iWJWpvl5WM8FECAk9aQE) |
+| Mar 3, 2016   | EGG Call | Family history sharing, Concordance in ClinVar submissions | [Link](https://docs.google.com/presentation/d/1wBE641Pv_VRohEzhJJiMnjLdUqXa95A--guQNIymvXs) |
+| Feb 4, 2016   | EGG Call | Consensus data definitions, BRCA data modeling, Faculty space mock-up| [Link](https://docs.google.com/presentation/d/1cF2bYn7t0ewuTig1RaFdm94_Vmoj2wbp7j5MpRN7Vlc) |
+| Jan 21, 2016   | EGG Call | CIMBA, Variant repository overlap| [Link](https://docs.google.com/presentation/d/1xnY28j9Ff7MDTwwSkT9ytO063ZrBxAnR4z8PuE8nHTc) |
+| Jan 7, 2016   | EGG Call | Website developments, COGR intro | [Link](https://docs.google.com/presentation/d/1BQgxXx3ZHb1tNWan42ynYObIljoGj99R9EkE3fnyjus) |
+| Nov 19, 2015   | EGG Call | Family history data sharing | [Link](https://docs.google.com/presentation/d/1vz8UcQ7piyoRKMYZnvHpnLJ48JBQH0HDw4z8vpMRhWA) |
+| Nov 16, 2015   | Steering Committee Call | Family history data sharing| [Link](https://docs.google.com/presentation/d/1thoPdqLcW7kTvbJmu2aDP0zPCjo5TtYdMWbVpaLAV_I) |
+| Nov 12, 2015   | EGG Call | Family history data sharing | [Link](https://docs.google.com/presentation/d/1vz8UcQ7piyoRKMYZnvHpnLJ48JBQH0HDw4z8vpMRhWA) |
+| Nov 5, 2015   | EGG Call | Family history data sharing, website update | [Link](https://docs.google.com/presentation/d/1iJ50q06_UO15JRKI9xZiX2OwNBZ0eUvfOYEC3S0PGsU) |
+| Sep 17, 2015   | EGG Call | Website update, Data definitions | [Link](https://docs.google.com/presentation/d/1AGjOxuro9RvxjPjDe0LwsyZExf3uNnCW7HmrfRhVswk) |
+| Sep 3, 2015   | EGG Call | IG update, website update| [Link](https://docs.google.com/presentation/d/1g-XGCZtJC8jvoodqdjUzLKZIR6tB-AijO4t2NA3xQmM) |
+| Jul 16, 2015   | EGG Call | Interpretation group, classification rules| [Link](https://docs.google.com/presentation/d/1ypgXhg-PqOouMVwjI9bF1bzyupmh8wKy6e_XGrbrxLo) |
+| Jul 2, 2015   | EGG Call | Follow-up from Paris and Leiden meetings | [Link](https://docs.google.com/presentation/d/1rgXFZTRqJmr7SbeABevhDz6ybUaptsyi-z6UW0IIuVk) |
+| Jun 12, 2015   | Paris UNESCO meeting | | [Link 1](https://drive.google.com/file/d/0BxyiqT69qaQxNnVIbG42cTEzSms) [Link 2](https://drive.google.com/file/d/0BxyiqT69qaQxTUx4VkNYbW0ycjQ) |
+| Jun 9, 2015   | Cancer Project Leiden | | [Link 1](https://drive.google.com/file/d/0BxyiqT69qaQxS3VOaVktRVhlcEk) [Link 2](https://drive.google.com/file/d/0BxyiqT69qaQxOXBEV3d3QklVWk0) [Link 3](https://docs.google.com/presentation/d/1MwsFAnDZi0qA54vUprD0Plsiis5i6t6TfU3MNBvRXCg) |
+| Jun 4, 2015   | EGG Call | Paris, Leiden meeting planning | [Link](https://docs.google.com/presentation/d/1AVqgc7a-uzSzg1vf3X6j_ndkAIBAcaPzKmEJ3uvsAuU) |
+| May 28, 2015   | EGG Call | | [Link](https://docs.google.com/presentation/d/1fNhH6zbvDVHxfYy3HVVHwpaetKaMt21hmksREVn_jQo) |
+| May 21, 2015   | EGG Call | | [Link (notes only)](https://drive.google.com/file/d/0B-tOVGZbClSxaGJIaUN2Y3JBYjQ) |
+| May 14, 2015   | EGG Call | Organization, task teams| [Link](https://docs.google.com/presentation/d/18ofRmcPEWThVLddC3etQ2B42rLLA1FKrQg4w2R3-iMw) |
+| May 7, 2015   | EGG Call | Subgroup definitions, EGG organization | [Link](https://docs.google.com/presentation/d/1pNVH19nU2sMO6_jUlMDMEg8ZRlpTSPN7zcJKboykpYc) |
