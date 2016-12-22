@@ -9,7 +9,7 @@ Variant data:
 
 58 LOVD variants were removed in this release.  We are working with the LOVD team to move to a new system for obtaining their variant data, and these 58 variants were missing from the data that we downloaded from LOVD.  We are working actively with the engineers at LOVD to address this problem.
 
-The LOVD fields Functional Analysis Method, Functional Analysis Result and Variant Haplotype are blank for all LOVD variants. Under the new system by which we receive variant data from LOVD, those fields are not yet available.
+The LOVD fields Variant Frequency, Functional Analysis Method, Functional Analysis Result and Variant Haplotype are blank for all LOVD variants. Under the new system by which we receive variant data from LOVD, those fields are not yet available.
 
 One ENIGMA variant (c.671-245_671-244insAGG) appears in the Removed Variants list, despite the fact that no ENIGMA variants have been removed.  This is really because the genomic coordinates of the variant have changed (we had previously been displaying an incorrect genomic coordinate).  Because we represent variants internally by genomic coordinates, when the coordinates of a variant have changed relative to a previous release, we count the old coordinates as removed and the new coordinates as added.  We are looking for ways to better account for the same variant being represented with different coordinates.
 
