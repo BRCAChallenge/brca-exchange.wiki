@@ -4,8 +4,9 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
+| Jan 5, 2017   | Wireframes of the news feed | To be developed | [Link](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)
+| Jan 1, 2017   | Wireframes of Versioning | In beta test | [Link](https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0) | [Beta](http://brcaexchange-dev.cloudapp.net/)
 | Dec 15, 2016  | Conceptual view of All Public Data 1.0 | Gathering information | [Link](https://docs.google.com/presentation/d/1ggpWoQ21kizOGzrQCQdV_w_2YdRyCIvuvejo107ivbU) | (none yet)
-| Jan 1, 2017   | Wireframes of Versioning | Under development | [Link](https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0) | [Beta](http://brcaexchange-dev.cloudapp.net/)
 | Feb 4, 2016   | Wire Frames of User Upload interface | Soliciting input | [Link](https://docs.google.com/presentation/d/1G6WIZPgjZ5hgCjMAzBriSMAWusWzV8HPtpUVpIFhsCo) | (none yet) 
 | Jul 28, 2016   | Wire Frames of Community Space (formerly Faculty Pages) | Completed | [Link] (https://docs.google.com/presentation/d/1rJ0_1Cpl9ePovhFm7ZsAjxQLsqI9AH8RqH-VksW3sVY) | [Production](http://brcaexchange.org/)
 | May 27, 2016   | Wireframes of 'Expert Reviewed' section of the website | Completed | [Link](https://docs.google.com/presentation/d/1VuWmLXl39fJYqlYn0mStoPkUDeKzIcYhO8kZOcG1wXM) | [Production](http://brcaexchange.org/)
