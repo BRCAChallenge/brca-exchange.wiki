@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| January 16, 2017 | EGG Call | System design for case-level data aggregation | [Link](https://docs.google.com/presentation/d/1Trg04spURQMCuHsmc_r23rB9AvFU0epFf_EnysjN2tw/edit#slide=id.p)
 | January 5, 2017 | EGG Call | News Page, Case-level data preliminaries | [Link](https://docs.google.com/presentation/d/1u9TmH81NM0kdWgq6RYi1gzVowIyDlrUIIow5jWR76M8/edit#slide=id.p)
 | December 15, 2016 | EGG Call | ClinGen Curator toolkit | [Link](https://docs.google.com/presentation/d/13dY5GvuPzI4CFBcNPgZSgl7oigRoqbka4ATg-xh-U9E/edit#slide=id.gcd9188853_0_0)
 | December 1, 2016 | EGG Call | Versioning 2.0, Mobile App | [Link](https://docs.google.com/presentation/d/1KhenjFdtGkhQ-8HtrwAUYrY6VBPLHs99SnsM3DC_ljo)
