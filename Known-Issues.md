@@ -1,5 +1,5 @@
 KNOWN ISSUES in beta test BRCA Exchange
-Last Updated: Dec 22 , 2016
+Last Updated: Feb 14, 2017
 
 To report new issues, please email brcaexchange@gmail.com.
 
@@ -7,7 +7,9 @@ We have identified the following issues:
 
 Variant data:
 
-58 LOVD variants were removed in this release.  We are working with the LOVD team to move to a new system for obtaining their variant data, and these 58 variants were missing from the data that we downloaded from LOVD.  We are working actively with the engineers at LOVD to address this problem.
+Approximately 1,000 ENIGMA classifications are not making it through the pipeline because of errors encountered in HGVS parsing.  These classifications involve structural or indel variants, and HGVS strings that do not specify allele strings (e.g. NM_007294.3:c.102del as opposed to NM_007294.3:c.102delT).  We are aware of this problem and are focusing on addressing it.
+
+58 LOVD variants were removed in a recent release.  We are working with the LOVD team to move to a new system for obtaining their variant data, and these 58 variants were missing from the data that we downloaded from LOVD.  We are working actively with the engineers at LOVD to address this problem.
 
 The LOVD fields Variant Frequency, Functional Analysis Method, Functional Analysis Result and Variant Haplotype are blank for all LOVD variants. Under the new system by which we receive variant data from LOVD, those fields are not yet available.
 
