@@ -4,7 +4,7 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
-| Feb 22, 2017  | Wireframes of the Fact Sheet | To be developed | [Link](https://docs.google.com/document/d/119NoEPspwqs08tET_kjT3yP2RuoEuX3U-4qfM2jfzIw/edit?usp=sharing)
+| Feb 22, 2017  | Wireframes of the Fact Sheet | To be developed | [Link](https://docs.google.com/document/d/119NoEPspwqs08tET_kjT3yP2RuoEuX3U-4qfM2jfzIw/edit?usp=sharing) | (none yet)
 | Feb 22, 2017   | Wireframes of the news feed | To be developed | [Link](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p) | (none yet)
 | Jan 1, 2017   | Wireframes of Versioning | In beta test | [Link](https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0) | [Beta](http://brcaexchange-dev.cloudapp.net/)
 | Dec 15, 2016  | Conceptual view of All Public Data 1.0 | Gathering information | [Link](https://docs.google.com/presentation/d/1ggpWoQ21kizOGzrQCQdV_w_2YdRyCIvuvejo107ivbU) | (none yet)
