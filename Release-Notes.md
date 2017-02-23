@@ -1,8 +1,28 @@
+## Data Update Feb 2017 Release Notes
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on February 21, 2011
+* Target release to [production](http://brcaexchange.org) on February 28, 2017
+
+### Features
+* Updates the data
+* Adds the video to the home page
+* Adds the Data Submission Policy
+
+## Versioning Release 2.0 Notes
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on December 12, 2016
+* Released to [production](http://brcaexchange.org) on January 6, 2017
+
+### Features
+* An interface to allow users to see how the data on a variant has been changing, implementing the Versioning 2.0 wireframes.
+
 ## Versioning Release 1.0 Notes
 
 ### Timeline
-* Target release to [beta](http://brcaexchange.cloudapp.net:9001) on October 17, 2016
-* Target release to [production](http://brcaexchange.org) on November 1, 2016
+* Released to [beta](http://brcaexchange.cloudapp.net:9001) on November 3, 2016
+* Released to [production](http://brcaexchange.org) on November 8, 2016
 
 ### Features
 * An interface to allow users to download previous versions of the download data, implementing the Versioning 1.0 wireframes.
