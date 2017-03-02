@@ -7,4 +7,4 @@ This wiki is used for communicating and coordinating BRCA Exchange software deve
 * [Release Notes](https://github.com/BD2KGenomics/brca-exchange/wiki/Release-Notes) summarizes recent software releases.
 * [Software Developers' Corner](https://github.com/BD2KGenomics/brca-exchange/wiki/Software-Developers'-Corner) contains some notes on specific software development issues.
 * [Specifications and Prototypes](https://github.com/BD2KGenomics/brca-exchange/wiki/Specifications-and-prototypes) contains pointers to wireframes and other functional specifications, their release status (if any), and what systems they may be found on (if any).
-* [Upcoming and Completed Development Sprints](https://github.com/BD2KGenomics/brca-exchange/wiki/Upcoming-and-completed-Development-Sprints) summarizes upcoming and completed software releases, with brief overviews of the functionality implemented in each.
+
