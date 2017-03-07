@@ -4,7 +4,7 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
-| March 6, 2017 | Wireframes of the All Public Data Portal Details Pages | Gathering feedback | [Link](https://docs.google.com/presentation/d/1LxkeNb7AQpDalT9gCaZky4s5LDu1AvFpcnJI03YG-sE/edit?usp=sharing) | (none yet)
+| March 6, 2017 | Wireframes of the All Public Data Portal Details Pages | Soliciting Input| [Link](https://docs.google.com/presentation/d/1LxkeNb7AQpDalT9gCaZky4s5LDu1AvFpcnJI03YG-sE/edit?usp=sharing) | (none yet)
 | Feb 22, 2017  | Wireframes of the Fact Sheet | To be developed | [Link](https://docs.google.com/document/d/119NoEPspwqs08tET_kjT3yP2RuoEuX3U-4qfM2jfzIw/edit?usp=sharing) | (none yet)
 | Feb 22, 2017   | Wireframes of the news feed | To be developed | [Link](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p) | (none yet)
 | Jan 1, 2017   | Wireframes of Versioning | Completed | [Link](https://docs.google.com/presentation/d/1cZ50K-lr12cmEm-nmgkRqAiQhuIhPDs00JeWp3TshM0) | [Production](http://brcaexchange.org/)
