@@ -7,8 +7,6 @@ We have identified the following issues:
 
 Variant data:
 
-Approximately 1,000 ENIGMA classifications are not making it through the pipeline because of errors encountered in HGVS parsing.  These classifications involve structural or indel variants, and HGVS strings that do not specify allele strings (e.g. NM_007294.3:c.102del as opposed to NM_007294.3:c.102delT).  We are aware of this problem and are focusing on addressing it.
-
 58 LOVD variants were removed in a recent release.  We are working with the LOVD team to move to a new system for obtaining their variant data, and these 58 variants were missing from the data that we downloaded from LOVD.  We are working actively with the engineers at LOVD to address this problem.
 
 The LOVD fields Variant Frequency, Functional Analysis Method, Functional Analysis Result and Variant Haplotype are blank for all LOVD variants. Under the new system by which we receive variant data from LOVD, those fields are not yet available.
@@ -18,6 +16,10 @@ One ENIGMA variant (c.671-245_671-244insAGG) appears in the Removed Variants lis
 A number of structural variants (eg c.5641_5644delAAAT) appear to have incorrect coordinate translations, and is off by one base.  We’re aware of this issue, which affects some but not all structural variants, and are looking into it.
 
 ## The following are issues that are currently resolved 
+Data Pipeline:
+
+Approximately 1,000 ENIGMA classifications are not making it through the pipeline because of errors encountered in HGVS parsing.  These classifications involve structural or indel variants, and HGVS strings that do not specify allele strings (e.g. NM_007294.3:c.102del as opposed to NM_007294.3:c.102delT).  This issue arose from a bug in a third party library.  We have found a workaround for it, and applied it to most ENIGMA expert-reviewed variants.  We have not yet applied it to the earliest batch of expert-reviewed variants, due to technical issues which we are currently addressing.
+
 User Interface:
 
 Searches that should return no search results are returning false positive search results instead.  We are looking into this.
