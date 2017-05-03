@@ -4,6 +4,11 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| May 2, 2017 | EGG Call | Case level data aims | [Link](https://docs.google.com/presentation/d/1ExB5SxqMcgl0HcthEPbv7b-b7wKhCyNi6N31ybZAF9w/edit?usp=sharinghttps://docs.google.com/presentation/d/1ExB5SxqMcgl0HcthEPbv7b-b7wKhCyNi6N31ybZAF9w/edit?usp=sharing)
+|April 18, 2017 | EGG Call | Variant details pages, fact sheet | [Link](https://docs.google.com/presentation/d/1DWlBxO-emtbaHS-X-o6NSidTFrSh_zwJF63JzyZ3sis/edit?usp=sharing)
+| April 4, 2017 | EGG Call | Variant details pages | [Link](https://docs.google.com/presentation/d/1OoBM7h4E9H5RYF6YkAKB8n9T2NCGK5lsRAvtFu-ALz0/edit?usp=sharing)
+| March 21, 2017 | EGG Call | Variant details page, Mobile app | [Link](https://docs.google.com/presentation/d/1EtMlpQ8m8aO4NRnlYM9zeKjgMFQhdaR2Ml0eBwhL6eg/edit?usp=sharing)
+| March 7, 2017 | EGG Call | Fact sheet, variant details interface | [Link](https://docs.google.com/presentation/d/1EtMlpQ8m8aO4NRnlYM9zeKjgMFQhdaR2Ml0eBwhL6eg/edit?usp=sharing)
 | February 21, 2017 | EGG Call | News feed, Fact sheet, Variant filtering | [Link](https://docs.google.com/presentation/d/1Ve0ZOeg_o8vg9ZLm9O7VriDOr0Zi2sNEh6xYnBkQBoM/edit?usp=sharing) 
 | February 7, 2017 | EGG Call | Update, News Feed, Fact Sheet | [Link](https://docs.google.com/presentation/d/1yuumG-vbG4un87A1ibutPIzo-FuB0UFuto5V81TVS8U/edit?usp=sharing) 
 | January 16, 2017 | EGG Call | System design for case-level data aggregation | [Link](https://docs.google.com/presentation/d/1Trg04spURQMCuHsmc_r23rB9AvFU0epFf_EnysjN2tw/edit#slide=id.p)
