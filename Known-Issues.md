@@ -7,9 +7,7 @@ We have identified the following issues:
 
 Variant data:
 
-58 LOVD variants were removed in a recent release.  We are working with the LOVD team to move to a new system for obtaining their variant data, and these 58 variants were missing from the data that we downloaded from LOVD.  We are working actively with the engineers at LOVD to address this problem.
-
-The LOVD fields Variant Frequency, Functional Analysis Method, Functional Analysis Result and Variant Haplotype are blank for all LOVD variants. Under the new system by which we receive variant data from LOVD, those fields are not yet available.
+The max allele frequency data has been computed over 1000 Genomes and ESP, but not yet ExAC.  We will soon include ExAC in these calculations.
 
 One ENIGMA variant (c.671-245_671-244insAGG) appears in the Removed Variants list, despite the fact that no ENIGMA variants have been removed.  This is really because the genomic coordinates of the variant have changed (we had previously been displaying an incorrect genomic coordinate).  Because we represent variants internally by genomic coordinates, when the coordinates of a variant have changed relative to a previous release, we count the old coordinates as removed and the new coordinates as added.  We are looking for ways to better account for the same variant being represented with different coordinates.
 
@@ -17,6 +15,10 @@ A number of structural variants (eg c.5641_5644delAAAT) appear to have incorrect
 
 ## The following are issues that are currently resolved 
 Data Pipeline:
+
+58 LOVD variants were removed in a recent release.  We are working with the LOVD team to move to a new system for obtaining their variant data, and these 58 variants were missing from the data that we downloaded from LOVD.  We are working actively with the engineers at LOVD to address this problem.
+
+The LOVD fields Variant Frequency, Functional Analysis Method, Functional Analysis Result and Variant Haplotype are blank for all LOVD variants. Under the new system by which we receive variant data from LOVD, those fields are not yet available.
 
 Approximately 1,000 ENIGMA classifications are not making it through the pipeline because of errors encountered in HGVS parsing.  These classifications involve structural or indel variants, and HGVS strings that do not specify allele strings (e.g. NM_007294.3:c.102del as opposed to NM_007294.3:c.102delT).  This issue arose from a bug in a third party library.  We have found a workaround for it, and applied it to most ENIGMA expert-reviewed variants.  We have not yet applied it to the earliest batch of expert-reviewed variants, due to technical issues which we are currently addressing.
 
