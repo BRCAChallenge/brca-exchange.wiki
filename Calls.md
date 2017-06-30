@@ -4,6 +4,8 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| June 20, 2017 | EGG Call | Brainstorming on upcoming goals | [Link](https://docs.google.com/presentation/d/1HgJeRkdhlaJnYSXlq1HRoLo5q4G-o-QO_wSeD1wdgFw/edit?usp=sharing)
+| June 6, 2017 | EGG Call | NextProt Presentation | [Link](https://docs.google.com/presentation/d/1NFz_lPjzmCZsGVn56biBCeOuNSCdN3LDfB63PmWKk7s/edit?usp=sharing)
 | May 16, 2017 | EGG Call | ITCR grant aims | [Link](https://docs.google.com/presentation/d/1L6IxBK1-iR9hN0vo8THHaZ6d7KFsXKgobE4xJIQ2oOk/edit?ts=591b3dc8#slide=id.gcd9188853_0_0)
 | May 2, 2017 | EGG Call | Case level data aims | [Link](https://docs.google.com/presentation/d/1ExB5SxqMcgl0HcthEPbv7b-b7wKhCyNi6N31ybZAF9w/edit?usp=sharinghttps://docs.google.com/presentation/d/1ExB5SxqMcgl0HcthEPbv7b-b7wKhCyNi6N31ybZAF9w/edit?usp=sharing)
 |April 18, 2017 | EGG Call | Variant details pages, fact sheet | [Link](https://docs.google.com/presentation/d/1DWlBxO-emtbaHS-X-o6NSidTFrSh_zwJF63JzyZ3sis/edit?usp=sharing)
