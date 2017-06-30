@@ -6,7 +6,56 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
 
 ##
 
-## Data Update Feb 2017 
+
+## June 2017 
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on June 26, 2017
+* Target release to [production](http://brcaexchange.org) on June 30, 2017
+
+### Features
+* Adds content from ExAC Minus TCGA: allele frequencies, allele counts, allele numbers, and homozygous allele counts for the subpopulations AFR, AMR, EAS, FIN, NFE, OTH, SAS.
+
+##
+
+## May 2017 
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on May 24, 2017
+* Target release to [production](http://brcaexchange.org) on May 31, 2017
+
+### Features
+* Adds the LOVD fields Variant Effect, Genetic Origin, Submitters, Functional Analysis Method and Functional Analysis Result.  Many thanks to the LOVD team!
+* Adds the Show / Hide Column Section buttons to the All Public Data portal.  
+* Makes column selection and filter selection persistent between sessions.
+* Adds the Restore Defaults button to restore default settings for column selection and filters.
+
+##
+
+## April 2017 
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on April 24, 2017
+* Target release to [production](http://brcaexchange.org) on May 1, 2017
+
+### Features
+* New tiled user interface for the variant details pages
+* New Facts & Stats page
+
+##
+
+## March 2017 
+
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on March 22, 2017
+* Target release to [production](http://brcaexchange.org) on March 29, 2017
+
+### Features
+* Back-end refactoring
+
+##
+
+## Feb 2017 
 
 ### Timeline
 * Released to [beta](http://brcaexchange.cloudapp.net) on February 21, 2011
