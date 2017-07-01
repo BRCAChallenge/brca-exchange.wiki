@@ -12,17 +12,17 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Define the data elements needed for co-occurrence analysis.  See the draft specification.
 
-* Develop methods to interpret PDF-formatted medical reports.  See Confluence page.
+* Develop methods to interpret PDF-formatted medical reports.  See the [Google doc](https://docs.google.com/document/d/1FCbxjSrpUmNZkGfXH69Qtkss1D_7Eyoc3K_5aPF3CAA/edit?usp=sharing).
 
-* Develop methods to identify case-level records with one-way cryptographic hashes.  See Confluence page.
+* Develop methods to identify case-level records with one-way cryptographic hashes.
 
 ### Variant-level analysis
 
-* Compute the splicing prior.  See Confluence page.
+* Compute the splicing prior.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing).
 
 ### Portal refinements
 
-* Update the help pages.  See Confluence page.
+* Update the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange).
 
 
 
