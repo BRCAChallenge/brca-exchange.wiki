@@ -17,6 +17,10 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) (Amy).
 
+* Reporting on Beacons of all variants.  This code was developed by Audrey, and has not yet been integrated into the pipeline.
+
+* Literature search: currently refining the method for production (Audrey).
+
 * Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Unassigned)
 
 ***
