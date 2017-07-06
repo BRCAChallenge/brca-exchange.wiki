@@ -14,7 +14,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 ### Portal refinements
 
-* Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange).
+* Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) (Amy).
 
 ***
 
@@ -22,15 +22,15 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ## Collecting and presenting variant-level evidence
 
 ### Splicing and prediction of truncation
-* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants.
+* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants (Tyler, Melissa M, Luis).
 ### Gathering and presenting allele frequency data
 * Adding subpopulation data from ExAC: 
 
     * The BRCA Exchange output data now includes allele counts, allele numbers, homozygous counts and allele frequencies for the seven ExAC subpopulations: AFR, AMR, EAS, FIN, NFE, OTH, SAS.
 
-    * Prototype allele frequency graphs are under development (see the developer [sandbox](http://brcaexchange-dev.cloudapp.net:9001/)
+    * Prototype allele frequency graphs are under development (see the developer [sandbox](http://brcaexchange-dev.cloudapp.net:9001/) (Joe)
 
-* Incorporating data from gnomAD: Awaiting the release of "gnomAD minus TCGA"
+* Incorporating data from gnomAD: Awaiting the release of "gnomAD minus TCGA" (Sam)
 
 
 ***
@@ -42,7 +42,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ### Analysis Types
 
 * Co-occurrence
-    * See the [draft specification](https://docs.google.com/document/d/1dnQaRebqlEauLbT3z1Puk_Mi61KspIrmoUU2zzOH4Yg/edit?usp=sharing) for the data needed for co-occurrence.
+    * See the [draft specification](https://docs.google.com/document/d/1dnQaRebqlEauLbT3z1Puk_Mi61KspIrmoUU2zzOH4Yg/edit?usp=sharing) for the data needed for co-occurrence (Melissa).
 
 * Summary family history
     * See the UCSC [IRB exemption](https://drive.google.com/open?id=0B5RbGUy2SNSMWjhDNU03TzVKV2M) for the ENIGMA [pilot](https://drive.google.com/open?id=0B5RbGUy2SNSMVVlZTEw1OWVvYjQ)
@@ -50,9 +50,6 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ### Data collection issues
 
 * Parsing text data from images of reports
-    * See work [underway](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records) on researching methods for optical character recognition and handwriting analysis
+    * See work [underway](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records) on researching methods for optical character recognition and handwriting analysis (Chloe)
 
-* Managing redundancy: see work underway on one-way cryptographic hashes.
-
-* Define the data elements needed for co-occurrence analysis.  See the [draft specification](https://docs.google.com/document/d/1dnQaRebqlEauLbT3z1Puk_Mi61KspIrmoUU2zzOH4Yg/edit?usp=sharing).
-
+* Managing redundancy: see work underway on one-way cryptographic hashes (Johnnie).
