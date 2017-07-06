@@ -15,6 +15,8 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) (Amy).
 
+* Implement BRCA Exchange News [see wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p).  (Unassigned)
+
 ***
 
 
