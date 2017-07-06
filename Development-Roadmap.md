@@ -1,6 +1,5 @@
-# Development Roadmap
 
-This section links to material on the changes and new functionality planned for BRCA Exchange development.
+This section links to material on the changes and new functionality planned or underway for BRCA Exchange development.
 
 This page is updated quarterly. To get the most recent roadmap, please see our [Waffleboard](https://waffle.io/bd2kgenomics/brca).
 
