@@ -1,29 +1,58 @@
+# Development Roadmap
+
 This section links to material on the changes and new functionality planned for BRCA Exchange development.
 
 This page is updated quarterly. To get the most recent roadmap, please see our [Waffleboard](https://waffle.io/bd2kgenomics/brca).
 
-### Overview
+***
 
-* [Notes](https://docs.google.com/document/d/1ha3hTsu2JdH5pYVZfZ1Oo9dBVFxJlER3MTrnKHrbh3s/edit?usp=sharing) from a brainstorming meeting on upcoming development priorities
+## Big Picture
 
-### Case Level data analysis
+* [Here](https://docs.google.com/document/d/1ha3hTsu2JdH5pYVZfZ1Oo9dBVFxJlER3MTrnKHrbh3s/edit?usp=sharing) are notes from a brainstorming meeting on upcoming development priorities.  
 
-* Define the types of data needed for case-level analysis.  See the [draft specification](https://docs.google.com/document/d/1Sf9IeCZtjiN39pk6KQ101r-mtkAcO5oBB8C0UfbbFTg/edit?usp=sharing).
-
-* Define the data elements needed for co-occurrence analysis.  See the [draft specification](https://docs.google.com/document/d/1dnQaRebqlEauLbT3z1Puk_Mi61KspIrmoUU2zzOH4Yg/edit?usp=sharing).
-
-* Develop methods to interpret PDF-formatted medical reports.  See the [Google doc](https://docs.google.com/document/d/1FCbxjSrpUmNZkGfXH69Qtkss1D_7Eyoc3K_5aPF3CAA/edit?usp=sharing).
-
-* Develop methods to identify case-level records with one-way cryptographic hashes.
-
-### Variant-level analysis
-
-* Compute the splicing prior.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing).
+***
 
 ### Portal refinements
 
-* Update the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange).
+* Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange).
+
+***
 
 
+## Collecting and presenting variant-level evidence
 
+### Splicing and prediction of truncation
+* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants.
+### Gathering and presenting allele frequency data
+* Adding subpopulation data from ExAC: 
+
+    * The BRCA Exchange output data now includes allele counts, allele numbers, homozygous counts and allele frequencies for the seven ExAC subpopulations: AFR, AMR, EAS, FIN, NFE, OTH, SAS.
+
+    * Prototype allele frequency graphs are under development (see the developer [sandbox](http://brcaexchange-dev.cloudapp.net:9001/)
+
+* Incorporating data from gnomAD: Awaiting the release of "gnomAD minus TCGA"
+
+
+***
+
+## Collecting case-level evidence
+
+* See the [draft specification](https://docs.google.com/document/d/1Sf9IeCZtjiN39pk6KQ101r-mtkAcO5oBB8C0UfbbFTg/edit?usp=sharing) of forms of evidence by analysis type.
+
+### Analysis Types
+
+* Co-occurrence
+    * See the [draft specification](https://docs.google.com/document/d/1dnQaRebqlEauLbT3z1Puk_Mi61KspIrmoUU2zzOH4Yg/edit?usp=sharing) for the data needed for co-occurrence.
+
+* Summary family history
+    * See the UCSC [IRB exemption](https://drive.google.com/open?id=0B5RbGUy2SNSMWjhDNU03TzVKV2M) for the ENIGMA [pilot](https://drive.google.com/open?id=0B5RbGUy2SNSMVVlZTEw1OWVvYjQ)
+
+### Data collection issues
+
+* Parsing text data from images of reports
+    * See work [underway](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records) on researching methods for optical character recognition and handwriting analysis
+
+* Managing redundancy: see work underway on one-way cryptographic hashes.
+
+* Define the data elements needed for co-occurrence analysis.  See the [draft specification](https://docs.google.com/document/d/1dnQaRebqlEauLbT3z1Puk_Mi61KspIrmoUU2zzOH4Yg/edit?usp=sharing).
 
