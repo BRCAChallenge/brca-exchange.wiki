@@ -11,7 +11,9 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 ***
 
-### Portal refinements
+## Portal Development
+
+* Mobile app (Faisal)
 
 * Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) (Amy).
 
