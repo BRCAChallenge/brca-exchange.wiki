@@ -15,13 +15,15 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Mobile app (Faisal)
 
-* Restructure the help pages.  See the [Confluence page](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) (Amy).
+* Restructure the help pages ([Amy](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange)).
 
 * Reporting on Beacons of all variants.  This code was developed by Audrey, and has not yet been integrated into the pipeline.
 
 * Literature search: currently refining the method for production (Audrey).
 
 * Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Unassigned)
+
+* Expand the suite of unit tests ([Collin](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Collin+Abidi%3A+Unit+Testing))
 
 ***
 
@@ -35,7 +37,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
     * The BRCA Exchange output data now includes allele counts, allele numbers, homozygous counts and allele frequencies for the seven ExAC subpopulations: AFR, AMR, EAS, FIN, NFE, OTH, SAS.
 
-    * Prototype allele frequency graphs are under development (see the developer [sandbox](http://brcaexchange-dev.cloudapp.net:9001/) (Joe)
+    * Prototype allele frequency graphs are under development ([Joe](http://brcaexchange-dev.cloudapp.net:9001/))
 
 * Incorporating data from gnomAD: Awaiting the release of "gnomAD minus TCGA" (Sam)
 
@@ -59,4 +61,4 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 * Parsing text data from images of reports
     * See work [underway](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records) on researching methods for optical character recognition and handwriting analysis (Chloe)
 
-* Managing redundancy: see work underway on one-way cryptographic hashes (Johnnie).
+* Managing redundancy: see work [underway](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Johnnie+Chang%3A+One-Way+Cryptographic+Hashes+for+Patient+Data) on one-way cryptographic hashes (Johnnie).
