@@ -59,6 +59,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ### Data collection issues
 
 * Parsing text data from images of reports
-    * See work [underway](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records) on researching methods for optical character recognition and handwriting analysis (Chloe)
+    * OCR methods ([Chloe](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records))
 
-* Managing redundancy: see work [underway](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Johnnie+Chang%3A+One-Way+Cryptographic+Hashes+for+Patient+Data) on one-way cryptographic hashes (Johnnie).
+* Managing redundancy: one-way cryptographic hashes ([Johnnie](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Johnnie+Chang%3A+One-Way+Cryptographic+Hashes+for+Patient+Data))
+ 
