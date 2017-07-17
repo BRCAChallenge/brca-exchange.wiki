@@ -59,7 +59,8 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ### Data collection issues
 
 * Parsing text data from images of reports
-    * OCR methods ([Chloe](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records))
+    * OCR methods ([Chloe](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records)).  
+    * We have some scans of blank test order forms [here](https://drive.google.com/drive/folders/0ByXL2gFeQzlXd21oa1NpLWNDT0E?usp=sharing)
 
 * Managing redundancy: one-way cryptographic hashes ([Johnnie](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Johnnie+Chang%3A+One-Way+Cryptographic+Hashes+for+Patient+Data))
  
