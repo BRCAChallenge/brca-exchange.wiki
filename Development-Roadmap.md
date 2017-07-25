@@ -15,7 +15,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Mobile app (Faisal)
 
-* Restructure the help pages.  [Here](https://docs.google.com/a/ucsc.edu/document/d/1uGwxT32X4-TPSV6-fioj59LAiTmOtFb1_Vhgv3ghAfA/edit?usp=sharing) is a prototype page for background information targeted to a BRCA testing patient ([Amy](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange)).
+* Restructure the help pages.  [Here](https://docs.google.com/a/ucsc.edu/document/d/1uGwxT32X4-TPSV6-fioj59LAiTmOtFb1_Vhgv3ghAfA/edit?usp=sharing) is a prototype page for background information targeted to a BRCA testing patient.  And [here](https://docs.google.com/document/d/1j7Yc48pgv3xEUnNffp1GXvuFiGL72bjQrwFe7L6phz4/edit?ts=597788e0) is an outline of questions to ask of stakeholders such as patient advocates ([Amy](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange)).
 
 * Reporting on Beacons of all variants.  This code was developed by Audrey, and has not yet been integrated into the pipeline.
 
