@@ -9,6 +9,8 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * [Here](https://docs.google.com/document/d/1ha3hTsu2JdH5pYVZfZ1Oo9dBVFxJlER3MTrnKHrbh3s/edit?usp=sharing) are notes from a brainstorming meeting on upcoming development priorities.  
 
+* The UCSC and ETH Zurch BRCA Exchange teams will have a joint meeting in Santa Cruz on Aug 21-23. Here are some [planning notes](https://docs.google.com/document/d/1n8UMr4zJgG2skk-JyHYQbM2gSdDmkFP-cyGamwoYeC8/edit?usp=sharing) and a draft [agenda](https://docs.google.com/document/d/1_UXS_hXzQ1fu-Mrey1xlnWSYYfEfHIVbU37bj0B43FE/edit?usp=sharing). 
+
 ***
 
 ## Portal Development
