@@ -33,7 +33,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ## Collecting and presenting variant-level evidence
 
 ### Splicing and prediction of truncation
-* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants (Tyler, Melissa M, Luis).  These documents describe respectively the [method](https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing).
+* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants (Tyler, Melissa M, Luis).  These documents describe respectively the [method](https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing), and [this](https://docs.google.com/presentation/d/1qKPQ0cQBi0dweD-q32PQR2r7j5U78zj1e1B1edfhT5c/edit?usp=sharing) document shows wireframes for splicing data visualization.
 ### Gathering and presenting allele frequency data
 * Adding subpopulation data from ExAC: 
 
