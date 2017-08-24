@@ -2,6 +2,7 @@ This page will contain links to presentations on BRCA Exchange, to be shared for
 
 | Date          | Presentation Purpose          | Link  |
 | ------------- |-------------------------------|-------|
+| Aug 21, 2017 | Slides from the BRCA Exchange meeting at UC Santa Cruz | [Link](https://docs.google.com/presentation/d/1omLMNDHP5gu8Qr3McJcZ0SKcbPdEQKJ0_BYfswU8yRc/edit?usp=sharing)
 | Dec 2, 2016 | Poster presented by Melissa Cline at the BD2K All-Hands meeting in Bethesda | [Link](https://docs.google.com/presentation/d/1dPAstD-ZkOls1ffYxlKC1-RkCxfsm3xOmqbi53A-Uck)
 | Oct 17, 2016 | Presentation by Steve Lincoln at the BRCA Challenge workshop at the GA4GH Plenary meeting | [Link](https://drive.google.com/open?id=0B5RbGUy2SNSMZVdqcGRMLWg5NEU)
 | Oct 17, 2016 | Presentations by Gunnar Ratsch, Benedict Paten, Mary Goldman and Melissa Cline at the BRCA Challenge workshop at the GA4GH Plenary meeting | [Link](https://docs.google.com/presentation/d/1RetWlqmyUx12JzO_BWAtb5qJAFnvoM3GhcZd7Oi4hfg/edit#slide=id.g137ca278fe_0_25)
