@@ -4,6 +4,7 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
+| Aug 31, 2017 | Tiles that break out individual ClinVar submissions | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1Z59EaLeDm9tkhRBgeTuGcEo5N8JZolfZ6KWJQa3fcBI/edit?usp=sharing) | None
 | March 6, 2017 | Wireframes of the All Public Data Portal Details Pages | Partially implemented | [Link](https://docs.google.com/presentation/d/1LxkeNb7AQpDalT9gCaZky4s5LDu1AvFpcnJI03YG-sE/edit?usp=sharing) | [Production](http://brcaexchange.org/)
 | Feb 22, 2017  | Wireframes of the Fact Sheet | Completed | [Link](https://docs.google.com/document/d/119NoEPspwqs08tET_kjT3yP2RuoEuX3U-4qfM2jfzIw/edit?usp=sharing) | [Production](http://brcaexchange.org/)
 | Feb 22, 2017   | Wireframes of the news feed | To be developed | [Link](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p) | (none yet)
