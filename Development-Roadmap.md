@@ -21,7 +21,9 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Reporting on Beacons of all variants.  This code was developed by Audrey, and has not yet been integrated into the pipeline. There are throughput issues with all-against-all Beacon searches.  [These](https://drive.google.com/open?id=1TALr-H1HepT0N_oTBKQN1Zr7uvxY3Hs5qU9AjP0cCUI) wireframes propose an alternative approach, whereby Beacon data is fetched or refreshed per-variant, as demanded by users.
 
-* Literature search: currently refining the method for production (Audrey).
+* Literature search: currently refining the method for production (Audrey, Chloe).
+
+* BRCA Exchange / MuPIT integration (Melissa)
 
 * Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Unassigned)
 
