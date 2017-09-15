@@ -25,7 +25,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * BRCA Exchange / MuPIT integration (Melissa)
 
-* Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Unassigned)
+* Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Charlie)
 
 * Expand the suite of unit tests ([Collin](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Collin+Abidi%3A+Unit+Testing))
 
