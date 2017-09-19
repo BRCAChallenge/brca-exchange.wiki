@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| September 19, 2017 | EGG Call | Per-report, Beacon and splicing wireframes | [Link](https://docs.google.com/presentation/d/1HuXvFHdAc5lurzuhc17mlfimMuKEl20JknRuh46IxUk/edit?usp=sharing)
 | September 05, 2017 | EGG Call | Recap of August UCSC meeting | [Link](https://docs.google.com/presentation/d/1K5-H7yqOYfCV51Q7EJYGmN5i_UwOK_ee-uP5Wqkd6XE/edit?usp=sharing)
 | August 1, 2017 | EGG Call | End-user documentation | [Link](https://docs.google.com/presentation/d/12xzp-ziTcc63WVp3F6eN_tloyHcxNx2raPjionX7Tsg/edit?usp=sharing)
 | June 20, 2017 | EGG Call | Brainstorming on upcoming goals | [Link](https://docs.google.com/presentation/d/1HgJeRkdhlaJnYSXlq1HRoLo5q4G-o-QO_wSeD1wdgFw/edit?usp=sharing)
