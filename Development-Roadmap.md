@@ -19,8 +19,6 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Restructure the help pages.  [Here](https://drive.google.com/drive/u/1/folders/0AIfNk_218vFdUk9PVA) is a Google drive with patient-focused material.  [Here](https://docs.google.com/document/d/1j7Yc48pgv3xEUnNffp1GXvuFiGL72bjQrwFe7L6phz4/edit?ts=597788e0) is an outline of questions to ask of stakeholders such as patient advocates ([Amy](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange)).  And [here](https://docs.google.com/a/soe.ucsc.edu/document/d/1a5cZiRAd21nolavKSLcW_eSHkyZ-IJup4yaEOJvxFog/edit?usp=sharing) is a recent draft.
 
-* Reporting on Beacons of all variants.  This code was developed by Audrey, and has not yet been integrated into the pipeline. There are throughput issues with all-against-all Beacon searches.  [These](https://drive.google.com/open?id=1TALr-H1HepT0N_oTBKQN1Zr7uvxY3Hs5qU9AjP0cCUI) wireframes propose an alternative approach, whereby Beacon data is fetched or refreshed per-variant, as demanded by users.
-
 * Literature search: currently refining the method for production (Audrey, Chloe).
 
 * BRCA Exchange / MuPIT integration (Melissa)
@@ -35,14 +33,9 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ## Collecting and presenting variant-level evidence
 
 ### Splicing and prediction of truncation
-* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants (Tyler, Melissa M, Luis).  These documents describe respectively the [method](https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing), and [this](https://docs.google.com/presentation/d/1qKPQ0cQBi0dweD-q32PQR2r7j5U78zj1e1B1edfhT5c/edit?usp=sharing) document shows wireframes for splicing data visualization.  Finally, [this](https://docs.google.com/presentation/d/1195v-QnOi_PTc-a-X3d2Fyv2mO96xRq1rBbv5d7IvDA/edit?usp=sharing) document lists pseudocode for calculating the priors.
+* [Team Splicing](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Team+Splicing) is gathering the ingredients for computing the splicing prior, including predicting truncating variants (Tyler, Melissa M, Luis).  These documents describe respectively the [method](https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing), and [this](https://docs.google.com/presentation/d/1qKPQ0cQBi0dweD-q32PQR2r7j5U78zj1e1B1edfhT5c/edit?usp=sharing) document shows wireframes for splicing data visualization.  Finally, [this](https://docs.google.com/presentation/d/1195v-QnOi_PTc-a-X3d2Fyv2mO96xRq1rBbv5d7IvDA/edit?usp=sharing) document lists pseudocode for calculating the priors (Chloe).
 
 ### Gathering and presenting allele frequency data
-* Adding subpopulation data from ExAC: 
-
-    * The BRCA Exchange output data now includes allele counts, allele numbers, homozygous counts and allele frequencies for the seven ExAC subpopulations: AFR, AMR, EAS, FIN, NFE, OTH, SAS.
-
-    * Prototype allele frequency graphs are under development ([Joe](http://brcaexchange-dev.cloudapp.net:9001/))
 
 * Incorporating data from gnomAD: Awaiting the release of "gnomAD minus TCGA" (Sam)
 
