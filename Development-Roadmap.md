@@ -17,15 +17,14 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Mobile app (Faisal)
 
-* Reorganize and update the help pages with a focus of targeting genetic counselors for the Expert-Reviewed portal, and variant curators for the All Public Data portal.  See the links on the [Confluence](https://ucsc-cgl.atlassian.net/wiki/spaces/DIS/pages/77922340/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) page.
+* Reorganize and update the help pages with a focus of targeting genetic counselors for the Expert-Reviewed portal, and variant curators for the All Public Data portal.  See the links on the [Confluence](https://ucsc-cgl.atlassian.net/wiki/spaces/DIS/pages/77922340/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) page (Amy)
 
 * Literature search: currently refining the method for production (Audrey, Chloe).
 
 * BRCA Exchange / MuPIT integration (Melissa)
 
-* Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Charlie)
+* Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Open?  To be done?)
 
-* Expand the suite of unit tests ([Collin](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Collin+Abidi%3A+Unit+Testing))
 
 ***
 
@@ -48,6 +47,8 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ## Collecting case-level evidence
 
 * See the [draft specification](https://docs.google.com/document/d/1Sf9IeCZtjiN39pk6KQ101r-mtkAcO5oBB8C0UfbbFTg/edit?usp=sharing) of forms of evidence by analysis type.
+
+* We are awaiting status of an application for AmbryShare data.
 
 ### Analysis Types
 
