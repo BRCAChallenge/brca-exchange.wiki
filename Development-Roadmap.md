@@ -17,7 +17,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Mobile app (Faisal)
 
-* Restructure the help pages.  [Here](https://drive.google.com/drive/u/1/folders/0AIfNk_218vFdUk9PVA) is a Google drive with patient-focused material.  [Here](https://docs.google.com/document/d/1j7Yc48pgv3xEUnNffp1GXvuFiGL72bjQrwFe7L6phz4/edit?ts=597788e0) is an outline of questions to ask of stakeholders such as patient advocates ([Amy](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange)).  And [here](https://docs.google.com/a/soe.ucsc.edu/document/d/1a5cZiRAd21nolavKSLcW_eSHkyZ-IJup4yaEOJvxFog/edit?usp=sharing) is a recent draft.
+* Reorganize and update the help pages with a focus of targeting genetic counselors for the Expert-Reviewed portal, and variant curators for the All Public Data portal.  See the links on the [Confluence](https://ucsc-cgl.atlassian.net/wiki/spaces/DIS/pages/77922340/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) page.
 
 * Literature search: currently refining the method for production (Audrey, Chloe).
 
