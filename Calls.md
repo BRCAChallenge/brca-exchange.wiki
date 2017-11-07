@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| November 7, 2017 | EGG Call | Co-segregation analysis presentation, updates | [Link](https://docs.google.com/presentation/d/18AGGuJlHGcRpXjGVLPKxny8gXkMtCsNSmgcWsVh6zdI/edit?usp=sharing)
 | October 7, 2017 | EGG Call | Mobile app, GA4GH Plenary lead-up | [Link](https://docs.google.com/presentation/d/1PHpCta7P3ppoK4lFN8KHHcNQNgDCLJ5aKTvlBaKnONs/edit?usp=sharing)
 | September 19, 2017 | EGG Call | Per-report, Beacon and splicing wireframes | [Link](https://docs.google.com/presentation/d/1HuXvFHdAc5lurzuhc17mlfimMuKEl20JknRuh46IxUk/edit?usp=sharing)
 | September 05, 2017 | EGG Call | Recap of August UCSC meeting | [Link](https://docs.google.com/presentation/d/1K5-H7yqOYfCV51Q7EJYGmN5i_UwOK_ee-uP5Wqkd6XE/edit?usp=sharing)
