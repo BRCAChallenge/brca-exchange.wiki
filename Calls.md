@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| December 19, 2017 | EGG Tech Call | Automated calculation of priors | [Link](https://docs.google.com/presentation/d/1qh2eT1jjutVujow1yZ0CldwnRmEtUi21lWv_30zFK5E/edit?usp=sharing)
 | December 5, 2017 | EGG Call | Case level data strategy | [Link](https://docs.google.com/presentation/d/1Im2RvsCwKAhNJgE7QSG6q5KpqknEHgK1Np58rzwjDXM/edit?usp=sharing)
 | November 21, 2017 | EGG Call | Transcript viz, priors, documentation | [Link](https://docs.google.com/presentation/d/1wNVQz77eyntO--5nc5a5eYaAz979cQ5VNrKNGvvkQks/edit?usp=sharing)
 | November 7, 2017 | EGG Call | Co-segregation analysis presentation, updates | [Link](https://docs.google.com/presentation/d/18AGGuJlHGcRpXjGVLPKxny8gXkMtCsNSmgcWsVh6zdI/edit?usp=sharing)
