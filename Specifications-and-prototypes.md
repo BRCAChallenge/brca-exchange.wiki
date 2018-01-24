@@ -4,7 +4,9 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
-| Aug 31, 2017 | Tiles that break out individual ClinVar submissions | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1Z59EaLeDm9tkhRBgeTuGcEo5N8JZolfZ6KWJQa3fcBI/edit?usp=sharing) | None
+| Jan 23, 2018 | Updated allele frequency tiles | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/16XxYNfd78LKFq8Aa_cQRAUhMZt54MASHC5hnVkqlvN4/edit?usp=sharing) | None
+| Jan 23, 2018 | Presentation of priors | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1guicEAXkN42C34W9AD0vSwbmM6RLt2W3t-pko9BihO0/edit?usp=sharing) | None
+| Aug 31, 2017 | Tiles that break out individual ClinVar submissions | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1Z59EaLeDm9tkhRBgeTuGcEo5N8JZolfZ6KWJQa3fcBI/edit?usp=sharing) | [Sandbox](http://brcaexchange-dev.cloudapp.net:9005/)
 | March 6, 2017 | Wireframes of the All Public Data Portal Details Pages | Completed | [Link](https://docs.google.com/presentation/d/1LxkeNb7AQpDalT9gCaZky4s5LDu1AvFpcnJI03YG-sE/edit?usp=sharing) | [Production](http://brcaexchange.org/)
 | Feb 22, 2017  | Wireframes of the Fact Sheet | Completed | [Link](https://docs.google.com/document/d/119NoEPspwqs08tET_kjT3yP2RuoEuX3U-4qfM2jfzIw/edit?usp=sharing) | [Production](http://brcaexchange.org/)
 | Feb 22, 2017   | Wireframes of the news feed | To be developed | [Link](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p) | (none yet)
