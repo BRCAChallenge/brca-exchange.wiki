@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| March 6, 2018 | EGG Call | Medical devices, Transcript visualization | [Link](https://docs.google.com/presentation/d/10loUQEjzEiC-fmU7uZklf8XXS9PnGb3lo8ifLaiED6Y/edit#slide=id.gcd9188853_0_0)
 | February 20, 2018 | EGG Tech Call | Color Genomics Co-Occurrence Analysis | [Link](https://docs.google.com/presentation/d/1BoFd6A9KoOMY2sIeJjt9EVFoHOIJsjCgpQIUXPYeJRI/edit?usp=sharing)
 | February 6, 2018 | EGG Call | Nested Allele Frequency ile, Transcript viz, MuPIT | [Link](https://docs.google.com/presentation/d/1hwWBwTbzBdqMayq0G4Nn0aGETYkcyPKh0_-EGFR2GbA/edit?usp=sharing)
 | January 16, 2018 | EGG Call | Nested clinical significance tiles, other updates | [Link](https://docs.google.com/presentation/d/1Ue7KL5l8fUEq3qoGjMxEgAQtT_yxKTVRWaeRup5sf_s/edit?usp=sharing)
