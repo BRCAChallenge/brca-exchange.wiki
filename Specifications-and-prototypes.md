@@ -5,7 +5,7 @@ Please address any feedback to any material in the google doc itself as a commen
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
 | Feb 8, 2018   | MuPIT integration | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1tVXcBpoSzSTQhg1kJwifK2kwVeNy7VWzdknWPSYZyNY/edit?usp=sharing) | None
-| Jan 23, 2018 | Updated allele frequency tiles | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/16XxYNfd78LKFq8Aa_cQRAUhMZt54MASHC5hnVkqlvN4/edit?usp=sharing) | None
+| Jan 23, 2018 | Updated allele frequency tiles | Ready for development | [Link](https://docs.google.com/presentation/d/16XxYNfd78LKFq8Aa_cQRAUhMZt54MASHC5hnVkqlvN4/edit?usp=sharing) | None
 | Jan 23, 2018 | Presentation of priors | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1guicEAXkN42C34W9AD0vSwbmM6RLt2W3t-pko9BihO0/edit?usp=sharing) | None
 | Dec 19, 2017 | Transcript and Splicing Visualization | Soliciting Feedback | [Link](https://docs.google.com/presentation/d/1qKPQ0cQBi0dweD-q32PQR2r7j5U78zj1e1B1edfhT5c/edit?usp=sharing) | [Sandbox](http://brcaexchange-dev.cloudapp.net:9001/variant/68606)
 | Aug 31, 2017 | Tiles that break out individual ClinVar submissions | Completed | [Link](https://docs.google.com/presentation/d/1Z59EaLeDm9tkhRBgeTuGcEo5N8JZolfZ6KWJQa3fcBI/edit?usp=sharing) | [Production](http://brcaexchange.org/)
