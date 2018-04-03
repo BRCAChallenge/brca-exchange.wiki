@@ -5,6 +5,52 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
 ##
+## March 2018
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on April 3, 2018
+* Anticipating a release to [production](http://brcaexchange.org) on April 10, 2018
+
+### Features
+* Updated help text, including a new FAQ item describing how BRCA Exchange differs from other variant portals.
+
+##
+## February 2018
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on February 23, 2018
+* Released to [production](http://brcaexchange.org) on March 2, 2018
+
+### Features
+* Updated data, no UI changes.
+
+##
+## January 2018
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on January 26, 2018
+* Released to [production](http://brcaexchange.org) on February 5, 2018
+
+### Features
+* Nested clinical significance tiles
+* New help material under the expert-reviewed portal
+
+##
+## December 2017
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on December 20, 2017
+* Released to [production](http://brcaexchange.org) on January 3, 2018
+
+### Features
+* Updated data, no new UI features
+
+##
+## November 2017
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on November 29, 2017
+* Released to [production](http://brcaexchange.org) on December 6, 2017
+
+### Features
+* Updated data, no new UI features
+
+##
 ## October 2017
 ### Timeline
 * Released to [beta](http://brcaexchange.cloudapp.net) on October 26, 2017
