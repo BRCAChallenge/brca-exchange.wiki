@@ -1,4 +1,4 @@
-This will track the documentation drafts, circulation dates, and intended releases for each piece of documentation being developed. INT = Date Circulated for Internal review; FG = Date Circulated to Genetic Counselor Focus Group; EGG = Date Circulated to EGG 
+This Wiki will track the documentation drafts, circulation dates, and intended releases for each piece of documentation being developed. INT = Date Circulated for Internal review; FG = Date Circulated to Genetic Counselor Focus Group; EGG = Date Circulated to EGG 
 
 Please address any feedback to any material in the google doc itself as a comment.
 
