@@ -5,4 +5,4 @@ Please address any feedback to any material in the google doc itself as a commen
 | Date          | What was prototyped     | Release Goal | INT | FG | EGG | Links | 
 | ------------- | ----------------------- | ------------------ | --- | -- | --- | ----- | 
 | 4/3/18        | Reorganized/Updated APD Help | (Late) April | N/A | N/A |4/3| [GoogleDoc](https://docs.google.com/document/d/1h2UfcQRtyaCGMijaLr02t5VycW4gkHQMCz3PsEeb0WQ/edit#) |
-| 4/3/18 .      | Transcript Visualization Help Text | (Late) April | 3/27 | N/A | 4/3 | [GoogleDoc](https://docs.google.com/document/d/1OmJ5xNkN4VuNKThd7kAHKwpWLO5IJe_nLstRDxLm8Tg/edit) |
+| 4/3/18        | Transcript Visualization Help Text | (Late) April | 3/27 | N/A | 4/3 | [GoogleDoc](https://docs.google.com/document/d/1OmJ5xNkN4VuNKThd7kAHKwpWLO5IJe_nLstRDxLm8Tg/edit) |
