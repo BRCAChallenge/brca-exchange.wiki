@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| April 17, 2018 | EGG Tech Call | CRAVAT integration, in silico prediction | [Link](https://docs.google.com/presentation/d/1IYBbNtSV1_zNCTuw3TlFahnAsgDaI9ms6hQMWsqW6fQ/edit?usp=sharing)
 | April 3, 2018 | EGG Call | Nested allele frequency, per-submission versioning | [Link](https://docs.google.com/presentation/d/16a8nhfr1jh8OrvsjlpyvpXkVu8eu8uz5c_oPHtiRp58/edit?usp=sharing)
 | March 20, 2018 | EGG Tech Call | Transcript visualization, display of in silico prediction | [Link](https://docs.google.com/presentation/d/1aMGlZsacmdcydJ7oHBRc24AVX89D74WSc--w_0qCvAA/edit?usp=sharing)
 | March 6, 2018 | EGG Call | Medical devices, Transcript visualization | [Link](https://docs.google.com/presentation/d/10loUQEjzEiC-fmU7uZklf8XXS9PnGb3lo8ifLaiED6Y/edit#slide=id.gcd9188853_0_0)
