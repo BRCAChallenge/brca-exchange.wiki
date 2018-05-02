@@ -5,10 +5,22 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
 ##
+## April 2018
+### Timeline
+* Released to [beta](http://brcaexchange.cloudapp.net) on April 27, 2018
+* Anticipating a release to [production](http://brcaexchange.org) on May 7, 2018
+
+### Features
+* Release of the transcript visualization tile
+* Release of expanded versioning information, showing updates to individual ClinVar submissions
+* Refactoring of the Allele Frequency tile as a nested tile, for improved display properties
+* Expanded help text on variant searching, the clinical significance tiles, and the transcript visualization tile
+
+##
 ## March 2018
 ### Timeline
 * Released to [beta](http://brcaexchange.cloudapp.net) on April 3, 2018
-* Anticipating a release to [production](http://brcaexchange.org) on April 10, 2018
+* Released to [production](http://brcaexchange.org) on April 10, 2018
 
 ### Features
 * Updated help text, including a new FAQ item describing how BRCA Exchange differs from other variant portals.
