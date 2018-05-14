@@ -2,6 +2,7 @@ This page will contain links to presentations on BRCA Exchange, to be shared for
 
 | Date          | Presentation Purpose          | Link  |
 | ------------- |-------------------------------|-------|
+| May 14, 2018 | Presentation by Mandy Spurdle at HBOC 2018 on ENIGMA, BIC, ClinVar, BRCA Exchange data integration | [Link](https://drive.google.com/open?id=1_4dQarWer6Tw3dM1YtW5jetXkS5ng0hl)
 | March 13, 2018 | Presentation by Gunnar Ratsch at HGM | [Link](https://docs.google.com/presentation/d/1pMxaQVLiDBJl8_l4T0rk3bL9FmufmuA2O4VQw4DctPs/edit?usp=sharing)
 | Aug 21, 2017 | Slides from the BRCA Exchange meeting at UC Santa Cruz | [Link](https://docs.google.com/presentation/d/1omLMNDHP5gu8Qr3McJcZ0SKcbPdEQKJ0_BYfswU8yRc/edit?usp=sharing)
 | Dec 2, 2016 | Poster presented by Melissa Cline at the BD2K All-Hands meeting in Bethesda | [Link](https://docs.google.com/presentation/d/1dPAstD-ZkOls1ffYxlKC1-RkCxfsm3xOmqbi53A-Uck)
