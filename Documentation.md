@@ -11,3 +11,4 @@ _Italicized Text indicates projected Timelines._ Actual timelines non-italicized
 | 4/10/18       | ClinVar Tile Help Text  | CANCELLED       | 4/11 | N/A | N/A | [GoogleDoc](https://docs.google.com/document/d/10lT0hVGh9hvuaOeluRb23lZ5THekTa9KJH7vBtLXVUE/edit?usp=sharing) |
 | 4/10/18       | Allele Frequency Help Text | _May_             | 4/11 | N/A | _5/22_ | [GoogleDoc](https://docs.google.com/document/d/1bcHd2Dd2aOXh5sj3ArGYZlHcOWRYDdprcfdXt-lKtys/edit?usp=sharing), [Gitbook](https://amycoffin.gitbooks.io/may-release/content/) |
 | 5/20/18      | CRAVAT / MuPIT Help Text  | _May_             | 5/2 | N/A | _5/22_| [GoogleDoc](https://docs.google.com/document/d/1HKuzEh1WUJSgfqpDPt2Zb9bsw3LvD12ZcxKDfsnoOoM/edit?ts=5ace6091), [Gitbook](https://amycoffin.gitbooks.io/may-release/content/) |
+| 5/20/18       | Nontechnical _In Silico_ Probabilities | 5/14 | ? | ? | [GoogleDoc](https://docs.google.com/document/d/18w4O2mDCb7NqGzi10yLdmh64X_44tfkYRy0rhno0Ado/edit) |
