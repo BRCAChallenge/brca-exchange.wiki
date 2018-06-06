@@ -29,9 +29,8 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 ### Estimating priors
 * Chloe has implemented estimating priors of missense variants, based around pseudocode [here](https://docs.google.com/document/d/132uEmKKMYlzcBKoB4LQQw3rCv5llgxQxiiSCOGUftFk/edit?usp=sharing).  Zack is continuing with the estimation of priors for indel variants.
-* 
-
-(https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing), and previous versions of the pseudocode are [here](https://docs.google.com/presentation/d/1195v-QnOi_PTc-a-X3d2Fyv2mO96xRq1rBbv5d7IvDA/edit?usp=sharing).
+* Faisal is implementing the UI based on the [wireframes](https://docs.google.com/presentation/d/1guicEAXkN42C34W9AD0vSwbmM6RLt2W3t-pko9BihO0/edit?usp=sharing)
+* Amy is working on [general](https://docs.google.com/document/d/18w4O2mDCb7NqGzi10yLdmh64X_44tfkYRy0rhno0Ado/edit) and [detailed technical](https://docs.google.com/document/d/1ar06YyRd6Li4AYkvfrOzGFqJQIjigFVXGeGCe2A5og4/edit) documentation.
 
 ### Gathering and presenting allele frequency data
 
@@ -44,8 +43,6 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * See the [draft specification](https://docs.google.com/document/d/1Sf9IeCZtjiN39pk6KQ101r-mtkAcO5oBB8C0UfbbFTg/edit?usp=sharing) of forms of evidence by analysis type.
 
-* We are awaiting status of an application for AmbryShare data.
-
 ### Analysis Types
 
 * Co-occurrence
@@ -53,12 +50,3 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Summary family history
     * See the UCSC [IRB exemption](https://drive.google.com/open?id=0B5RbGUy2SNSMWjhDNU03TzVKV2M) for the ENIGMA [pilot](https://drive.google.com/open?id=0B5RbGUy2SNSMVVlZTEw1OWVvYjQ)
-
-### Data collection issues
-
-* Parsing text data from images of reports
-    * OCR methods ([Chloe](https://ucsc-cgl.atlassian.net/wiki/display/DIS/Chloe+Dlott%3A+Interpreting+images+of+patient+medical+records)).  
-    * We have some scans of blank test order forms [here](https://drive.google.com/drive/folders/0ByXL2gFeQzlXd21oa1NpLWNDT0E?usp=sharing)
-
-* Managing redundancy: one-way cryptographic hashes ([Johnnie](https://ucsc-cgl.atlassian.net/wiki/display/BRCAEX/Johnnie+Chang%3A+One-Way+Cryptographic+Hashes+for+Patient+Data))
- 
