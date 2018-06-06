@@ -5,10 +5,20 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
 ##
+## May 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on June 3, 2018
+* Anticipating release to [production](http://brcaexchange.org) on June 10, 2018
+
+### Features
+* Release of MuPIT integration
+* Update of the transcript visualization tile
+
+##
 ## April 2018
 ### Timeline
 * Released to [beta](http://brcaexchange.cloudapp.net) on April 27, 2018
-* Anticipating a release to [production](http://brcaexchange.org) on May 7, 2018
+* Released to [production](http://brcaexchange.org) on May 7, 2018
 
 ### Features
 * Release of the transcript visualization tile
