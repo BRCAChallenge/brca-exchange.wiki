@@ -17,11 +17,7 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 
 * Mobile app (Faisal)
 
-* Reorganize and update the help pages with a focus of targeting genetic counselors for the Expert-Reviewed portal, and variant curators for the All Public Data portal.  See the links on the [Confluence](https://ucsc-cgl.atlassian.net/wiki/spaces/DIS/pages/77922340/Amy+Coffin%3A+Curation+of+online+help+and+educational+material+for+BRCA+Exchange) page (Amy)
-
-* Literature search: currently refining the method for production (Audrey, Chloe).
-
-* BRCA Exchange / MuPIT integration (Melissa)
+* Literature search: currently refining the method for production (Joe).
 
 * Implement BRCA Exchange News (see the [wireframes](https://docs.google.com/presentation/d/1_nrMLev7kFo9pcNPDVA26mFaI6Fjc0TdWov_bcpT-Wg/edit#slide=id.p)).  (Open?  To be done?)
 
@@ -32,10 +28,10 @@ This page is updated quarterly. To get the most recent roadmap, please see our [
 ## Collecting and presenting variant-level evidence
 
 ### Estimating priors
-* Chloe is currently driving calculations of the priors, based around pseudocode [here](https://docs.google.com/document/d/132uEmKKMYlzcBKoB4LQQw3rCv5llgxQxiiSCOGUftFk/edit?usp=sharing).  Previous documentation is available for the  [method](https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing), and previous versions of the pseudocode are [here](https://docs.google.com/presentation/d/1195v-QnOi_PTc-a-X3d2Fyv2mO96xRq1rBbv5d7IvDA/edit?usp=sharing).
+* Chloe has implemented estimating priors of missense variants, based around pseudocode [here](https://docs.google.com/document/d/132uEmKKMYlzcBKoB4LQQw3rCv5llgxQxiiSCOGUftFk/edit?usp=sharing).  Zack is continuing with the estimation of priors for indel variants.
+* 
 
-### Transcript visualization
-* [this](https://docs.google.com/presentation/d/1qKPQ0cQBi0dweD-q32PQR2r7j5U78zj1e1B1edfhT5c/edit?usp=sharing) document shows wireframes for splicing data visualization.  Joe is in the process of implementing this visualization, as seen on his [sandbox](http://brcaexchange-dev.cloudapp.net:9001/).
+(https://docs.google.com/document/d/1RVMKMGpkRJ9Ej9thVwmML8zZaci9R6gyQ8a3WmLPggw/edit?usp=sharing) and the [data](https://docs.google.com/document/d/1oXXEKKdqsBUfT7e8BKmhGEUNUqwzyH73HucuzyaDqnc/edit?usp=sharing), and previous versions of the pseudocode are [here](https://docs.google.com/presentation/d/1195v-QnOi_PTc-a-X3d2Fyv2mO96xRq1rBbv5d7IvDA/edit?usp=sharing).
 
 ### Gathering and presenting allele frequency data
 
