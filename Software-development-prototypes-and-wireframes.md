@@ -4,8 +4,8 @@ Please address any feedback to any material in the google doc itself as a commen
 
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
-| June 6, 2018 | Presentation of priors II | Under Development | [Link]() | None |
-| June 6, 2018 | Presentation of priors I | Under Development | [Link](https://docs.google.com/presentation/d/1guicEAXkN42C34W9AD0vSwbmM6RLt2W3t-pko9BihO0/edit?usp=sharing) | [In Progress](http://brcaexchange-dev.cloudapp.net:9005/variant/44090) | 
+| June 6, 2018 | Presentation of indel priors | Under Development | [Link]() | None |
+| June 6, 2018 | Presentation of SNV priors | Under Development | [Link](https://docs.google.com/presentation/d/1guicEAXkN42C34W9AD0vSwbmM6RLt2W3t-pko9BihO0/edit?usp=sharing) | [In Progress](http://brcaexchange-dev.cloudapp.net:9005/variant/44090) | 
 | June 6, 2018 |  MuPIT integration | Completed | [Link](https://docs.google.com/presentation/d/1tVXcBpoSzSTQhg1kJwifK2kwVeNy7VWzdknWPSYZyNY/edit?usp=sharing) | [Beta](http://beta.brcaexchange.org)
 | June 6, 2018 | Updated allele frequency tiles | Completed | [Link](https://docs.google.com/presentation/d/16XxYNfd78LKFq8Aa_cQRAUhMZt54MASHC5hnVkqlvN4/edit?usp=sharing) | [Production](http://brcaexchange.org)
 | Dec 19, 2017 | Transcript Visualization | Completed | [Link](https://docs.google.com/presentation/d/1qKPQ0cQBi0dweD-q32PQR2r7j5U78zj1e1B1edfhT5c/edit?usp=sharing) | [Production](http://brcaexchange.org)
