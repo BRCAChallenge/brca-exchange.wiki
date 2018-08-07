@@ -4,6 +4,7 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| August 7, 2018 | EGG Call | Presentation on Find My Variant by Brian Shirts | [Link](https://docs.google.com/presentation/d/1JLr5dZxIlZUbVxXLtE1dxCnx67eURu9j5ygYIfzTMlA/edit?usp=sharing)
 | July 3, 2018 | EGG Call | Containers and APIs for co-occurrence and co-segregation | [Link](https://docs.google.com/presentation/d/1_0KZRN0uMtv1lYDRgSHG8slltT7U5H3UvC0irztMCqM/edit?usp=sharing)
 | June 5, 2018 | EGG Call | GA4GH Meeting, Mobile App update | [Link](https://docs.google.com/presentation/d/175vP1H_ANgcAaI72bwAuXUpWAY5HzNm1HohR4hto_OQ/edit?usp=sharing)
 | May 1, 2018 | EGG Call | CRAVAT integration, in silico prediction, goals for container methods | [Link](https://docs.google.com/presentation/d/1exKeTBJrXbRYUu4XavIzIAOSN5I-LHXETq3aWB2aMo0/edit?usp=sharing)
