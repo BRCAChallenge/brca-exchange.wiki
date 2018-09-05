@@ -7,7 +7,7 @@ We have identified the following issues:
 
 Variant data:
 
-A number of structural variants (eg c.5641_5644delAAAT) appear to have incorrect coordinate translations, and is off by one base.  We’re aware of this issue, which affects some but not all structural variants, and are looking into it.
+The ENIGMA consortium has recently submitted a number of new variant interpretations to ClinVar.  We are currently in the process of refactoring our ENIGMA submission pipeline, and do not yet show those new interpretations on the ENIGMA tile.  We do show those interpretations on the ClinVar tile in the All Public Data portal
 
 There are structural variants with ambiguous breakpoints in LOVD that we are not yet including in BRCA Exchange.  We are working with the GA4GH Genomic Knowledge workstream to assess best practices in representing the genomic coordinates of these variants.
 
