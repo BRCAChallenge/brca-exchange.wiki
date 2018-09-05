@@ -1,5 +1,5 @@
 KNOWN ISSUES in beta test BRCA Exchange
-Last Updated: November 9, 2017
+Last Updated: September 5, 2018
 
 To report new issues, please email brcaexchange@gmail.com.
 
