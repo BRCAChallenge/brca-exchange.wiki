@@ -4,6 +4,8 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| September 18, 2018 | EGG Tech Call | ClinGen Variant Evidence Registry | [Link](https://docs.google.com/presentation/d/1vjJ0SdqwPJvcte50QTS4hFEogaEdT3ByR-CQyhfRUg4/edit?usp=sharing)
+| September 4, 2018 | EGG Call | In silico priors update, Literature search update | [Link](https://docs.google.com/presentation/d/10YpUr98vBJaPJ1CvPvfPSnzkXIoRNxjfgVMXQwKZcf0/edit?usp=sharing)
 | August 21, 2018 | EGG Tech Call | In silico prediction tile, literature search tile | [Link](https://docs.google.com/presentation/d/1J_BycZqD2Dunfxr8FON3BKatgIctU6udzxbCOZx65EQ/edit#slide=id.p)
 | August 7, 2018 | EGG Call | Presentation on Find My Variant by Brian Shirts | [Link](https://docs.google.com/presentation/d/1JLr5dZxIlZUbVxXLtE1dxCnx67eURu9j5ygYIfzTMlA/edit?usp=sharing)
 | July 3, 2018 | EGG Call | Containers and APIs for co-occurrence and co-segregation | [Link](https://docs.google.com/presentation/d/1_0KZRN0uMtv1lYDRgSHG8slltT7U5H3UvC0irztMCqM/edit?usp=sharing)
