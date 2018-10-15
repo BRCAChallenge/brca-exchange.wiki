@@ -5,10 +5,49 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
 ##
+## September 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on October 12, 2018
+* Released to [production](http://brcaexchange.org) on October 19, 2018
+
+### Features
+* Updated data only, no new portal features
+
+##
+## August 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on September 7, 2018
+* Released to [production](http://brcaexchange.org) on September 14, 2018
+
+### Features
+* _in silico__ prior probabilities for missense variants
+* List of the expected synonyms (alternative variant names) expected for each variant
+
+##
+## July 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on August 1, 2018
+* Released to [production](http://brcaexchange.org) on August 8, 2018
+
+### Features
+* Database performance optimization
+* Help text reorganization
+
+##
+## June 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on July 5, 2018
+* Released to [production](http://brcaexchange.org) on July 12, 2018
+
+### Features
+* Updated LOVD tile and documentation
+* Help text tooltips
+
+##
 ## May 2018
 ### Timeline
 * Released to [beta](http://beta.brcaexchange.org) on June 3, 2018
-* Anticipating release to [production](http://brcaexchange.org) on June 10, 2018
+* Released to [production](http://brcaexchange.org) on June 10, 2018
 
 ### Features
 * Release of MuPIT integration
