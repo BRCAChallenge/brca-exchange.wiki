@@ -4,7 +4,7 @@ Developers:
 * Any new documentation can be visualized either on the developer’s feature branch or on the dev sandbox
 * Amy can also run the site locally on her own machine as she edits/updates changes to ensure more streamlined editing
 * Documentation needs to be started as early as possible, especially if it requires EGG commentary.  **Thus, Amy should be notified of documentation needs at the earliest stage in the development process as possible, and will communicate what she needs in order to begin drafting** (sandbox, feature-specific conversation with Melissa and developers, etc.) 
-* Ideally, there is 2 weeks for all EGG commentary on Google Docs, and they can be rendered into markdown 2-4 days prior to the beta release. Beta should have minimal and superficial commentary from EGG, though they can veto docs that do not meet standards during the beta period. 
+* Ideally, there is a 2 week review period for all EGG commentary on Google Docs, and they can be rendered into markdown 2-4 days prior to the beta release. Beta should have minimal and superficial commentary from EGG, though they can veto docs that do not meet standards during the beta period. 
 
 This table tracks the documentation drafts, circulation dates, and intended releases for each piece of documentation being developed. INT = Date Circulated for Internal review; FG = Date Circulated to Genetic Counselor Focus Group; EGG = Date Circulated to EGG 
 
