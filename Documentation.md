@@ -14,7 +14,8 @@ _Italicized Text indicates projected Timelines._ Actual timelines non-italicized
 
 | Date          | What was prototyped     | Release            | INT | FG | EGG | Links | 
 | ------------- | ----------------------- | ------------------ | --- | -- | --- | ----- | 
-| 10/7/18       | Expert Reviewed "Sprucing"  | _October_                | 10/12 | NA | 10/16 | [Help/ Classifications Google Doc](https://docs.google.com/document/d/1jzgutTaemMw62WmzY0bPAwYUrfBfqLb9lFKwUO-junk/edit) | 
+| 11/26/18 | Consolidation of Help/FAQ    | December           | 11/5| N/A | 11/7 | [Wireframes](https://docs.google.com/presentation/d/1jVxD0Qarccc742rM0JsDoWI2uGzm674O7LKp2zRZNzg/edit#slide=id.g46a99c2fc9_1_0) |
+| 10/7/18       | Expert Reviewed "Sprucing"  | October                | 10/12 | NA | 10/16 | [Help/ Classifications Google Doc](https://docs.google.com/document/d/1jzgutTaemMw62WmzY0bPAwYUrfBfqLb9lFKwUO-junk/edit) | 
 | 7/20/18       | Nontechnical _In Silico_ Probabilities Help Text | August |5/14, 6/15 | NA | 8/20-9/20 | [GoogleDoc](https://docs.google.com/document/d/18w4O2mDCb7NqGzi10yLdmh64X_44tfkYRy0rhno0Ado/edit) |
 | 4/3/18        | Reorganized/Updated APD Help | (Late) April | N/A | N/A |4/3| [GoogleDoc](https://docs.google.com/document/d/1h2UfcQRtyaCGMijaLr02t5VycW4gkHQMCz3PsEeb0WQ/edit#), [Specifications](https://docs.google.com/document/d/1E-1vELdJ-4b7f0ocyp-EtWaZD0Tv1rnLwqi0W1BxWGQ/edit?usp=sharing)|
 | 4/3/18        | Transcript Visualization Help Text | (Late) April | 3/27 | N/A | 4/3 | [GoogleDoc](https://docs.google.com/document/d/1OmJ5xNkN4VuNKThd7kAHKwpWLO5IJe_nLstRDxLm8Tg/edit) |
