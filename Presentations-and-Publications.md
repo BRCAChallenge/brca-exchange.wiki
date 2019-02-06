@@ -5,6 +5,7 @@ This page will contain links to presentations on BRCA Exchange, to be shared for
 | Jan 9, 2019 | BRCA Exchange marker paper at PLoS Genetics | [Link](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1007752) |
 | Oct 26, 2018 | Video on global data sharing, featuring Jill Holdren, prepared by GA4GH for the 2018 GA4GH plenary meeting in Basel.  Produced by Angela Page| [Link](https://www.youtube.com/watch?v=w79Yx2ffsxg&t=6s)
 | Oct 26, 2018 | Video on BRCA Exchange, featuring Andrea Downing, Melissa Cline, Sam Baxter, Mandy Spurdle, prepared by GA4GH for the 2018 GA4GH plenary meeting in Basel.  Produced by Angela Page | [Link](https://www.youtube.com/watch?v=B7UoC6nCuRk&t=10s)
+| Oct 3, 2018 | Poster presented at the GA4GH 6th Plenary meeting, Basel, Switzerland | [Link](https://docs.google.com/presentation/d/1gM3UpXM0aP9GfJ4ZUQ1KK1SvHZigo6GRjG8fMQstXEk/edit?usp=sharing)
 | May 14, 2018 | Presentation by Mandy Spurdle at HBOC 2018 on ENIGMA, BIC, ClinVar, BRCA Exchange data integration | [Link](https://drive.google.com/open?id=1_4dQarWer6Tw3dM1YtW5jetXkS5ng0hl)
 | March 13, 2018 | Presentation by Gunnar Ratsch at HGM | [Link](https://docs.google.com/presentation/d/1pMxaQVLiDBJl8_l4T0rk3bL9FmufmuA2O4VQw4DctPs/edit?usp=sharing)
 | Aug 21, 2017 | Slides from the BRCA Exchange meeting at UC Santa Cruz | [Link](https://docs.google.com/presentation/d/1omLMNDHP5gu8Qr3McJcZ0SKcbPdEQKJ0_BYfswU8yRc/edit?usp=sharing)
