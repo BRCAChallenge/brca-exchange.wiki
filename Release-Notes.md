@@ -4,6 +4,40 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * next developing software to implement the functionality prototyped, 
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
+
+##
+## December 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on December 18, 2018
+* Released to [production](http://brcaexchange.org) on January 4, 2019
+
+### Features
+* Incorporated the first (early) release of literature search results
+* Added support for displaying changes from previous versions of LOVD submissions, analogous to the support for ClinVar submissions.
+
+
+
+##
+## February 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on February 26, 2019
+* Released to [production](http://brcaexchange.org) on March 8, 2019
+
+### Features
+* Added the Functional Assay tile, with a subtile for the Findlay/Starita functional assay data
+* Updated the help text for the Functional Assay and Literature Search data
+* Several behind-the-scenes security and performance improvements
+
+##
+## November 2018
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on November 8, 2018
+* Released to [production](http://brcaexchange.org) on November 15, 2018
+
+### Features
+* Renamed the portals to Summary View and Detail View
+* Group LOVD submissions by variant, submitter and analysis method.  Previously, LOVD submissions were grouped by variant and submitter only.
+
 ##
 ## September 2018
 ### Timeline
