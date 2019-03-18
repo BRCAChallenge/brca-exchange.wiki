@@ -6,7 +6,7 @@ Please address any feedback to any material in the google doc itself as a commen
 | ------------- |-------------------------------|--------|----------------|----------------|
 | February 19, 2019 | Help/FAQ/More Consolidation | In Progress | [Link](https://docs.google.com/presentation/d/1TCtFdY2j6MTVBwBpP_TpqL36wMxVVlzo_ZEKV1b1YOg/edit?usp=sharing) | None |
 | November 5, 2018 | Functional Assay Results | Completed | [Link](https://docs.google.com/presentation/d/1l-FIkw1Y4thqABySj1VCs3z0xGHBXDqbKeRgTIao77o/edit?usp=sharing) | [Production](http://brcaexchange.org)
-| October 16, 2018 | Updates to Expert Reviewed Portal | Under Development | [Link](https://docs.google.com/presentation/d/1qWhXI7qke1PkQzwBpZhLizA8HUVwl3fySM8gkpPaolE/edit#slide=id.p) | None |
+| October 16, 2018 | Updates to Expert Reviewed Portal | Complete | [Link](https://docs.google.com/presentation/d/1qWhXI7qke1PkQzwBpZhLizA8HUVwl3fySM8gkpPaolE/edit#slide=id.p) | [Production](http://brcaexchange.org) |
 | July 30, 2018 | Literature Search Results | Completed | [Link](https://docs.google.com/presentation/d/1O6DRaoLr-wmlxgrK4HBKtjRh8UgHdJKqUz1Oi0s_RVk/edit?usp=sharing) | [Production](http://brcaexchange.org) |
 | June 6, 2018 | Presentation of indel priors | Under Development | [Link]() | None |
 | June 6, 2018 | Presentation of SNV priors | Under Development | [Link](https://docs.google.com/presentation/d/1guicEAXkN42C34W9AD0vSwbmM6RLt2W3t-pko9BihO0/edit?usp=sharing) | [Production](http://brcaexchange.org) | 
