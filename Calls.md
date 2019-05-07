@@ -4,6 +4,13 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| May 7, 2019 | EGG General Call | gnomAD integration, splicing data repository | [Link](https://docs.google.com/presentation/d/1ld_62Ur7gjO_r8kxAOsY2eNtm0DK0uGrFfDtJA8GoLA/edit?usp=sharing)
+| April 23, 2019 | EGG Technical Call | Splicing prediction by Joe Thomas and James Casaletto | [Link](https://docs.google.com/presentation/d/1ld_62Ur7gjO_r8kxAOsY2eNtm0DK0uGrFfDtJA8GoLA/edit?usp=sharing)
+| March 19, 2019 | EGG Technical Call | MuPIT Enhancements, gnomAD integration | [Link](https://docs.google.com/presentation/d/1ld_62Ur7gjO_r8kxAOsY2eNtm0DK0uGrFfDtJA8GoLA/edit?usp=sharing)
+| March 5, 2019 | EGG General Call | Varsome integration, Public Health England data | [Link](https://drive.google.com/drive/u/1/folders/1jfFXMm1ODFgpKroFKpInBkAf5qjNmTa6)
+| February 19, 2019 | EGG Technical Call | Leveraging somatic mutation data | [Link](https://drive.google.com/drive/u/1/folders/1jfFXMm1ODFgpKroFKpInBkAf5qjNmTa6)
+| February 4, 2019 | EGG General Call | CAGI ENIGMA assessment | [Link](https://drive.google.com/drive/u/1/folders/1jfFXMm1ODFgpKroFKpInBkAf5qjNmTa6)
+| January 15, 2019 | EGG General Call | Functional assays, literature search results | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
 | December 4, 2018 | EGG General Call | Functional assays, literature search, Color Data | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
 | November 6, 2018 | EGG General Call | VICC, Functional assay | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
 | October 16, 2018 | EGG Tech Call | Functional assay wireframes | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
