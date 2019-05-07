@@ -6,6 +6,16 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
 
 
 ##
+## April 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on April 24, 2019
+* Released to [production](http://brcaexchange.org) on May 1, 2019
+
+### Features
+* Updated the documentation organization
+
+
+##
 ## February 2019
 ### Timeline
 * Released to [beta](http://beta.brcaexchange.org) on February 26, 2019
@@ -16,15 +26,6 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
 * Updated the help text for the Functional Assay and Literature Search data
 * Several behind-the-scenes security and performance improvements
 
-
-##
-## April 2019
-### Timeline
-* Released to [beta](http://beta.brcaexchange.org) on April 24, 2019
-* Released to [production](http://brcaexchange.org) on May 1, 2019
-
-### Features
-* Updated the documentation organization
 
 ##
 ## December 2018
