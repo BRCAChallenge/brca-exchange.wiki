@@ -4,6 +4,9 @@ Note that this list is incomplete: there may or may not have been calls before, 
 
 | Date          | Call                          | Topics | Link  |
 | ------------- |-------------------------------|--------|-------|
+| December 4, 2018 | EGG General Call | Functional assays, literature search, Color Data | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
+| November 6, 2018 | EGG General Call | VICC, Functional assay | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
+| October 16, 2018 | EGG Tech Call | Functional assay wireframes | [Link](https://drive.google.com/open?id=1oC0rLfrEouUBW-9TR7qpXzw9Q1USpWtT)
 | September 18, 2018 | EGG Tech Call | ClinGen Variant Evidence Registry | [Link](https://docs.google.com/presentation/d/1vjJ0SdqwPJvcte50QTS4hFEogaEdT3ByR-CQyhfRUg4/edit?usp=sharing)
 | September 4, 2018 | EGG Call | In silico priors update, Literature search update | [Link](https://docs.google.com/presentation/d/10YpUr98vBJaPJ1CvPvfPSnzkXIoRNxjfgVMXQwKZcf0/edit?usp=sharing)
 | August 21, 2018 | EGG Tech Call | In silico prediction tile, literature search tile | [Link](https://docs.google.com/presentation/d/1J_BycZqD2Dunfxr8FON3BKatgIctU6udzxbCOZx65EQ/edit#slide=id.p)
