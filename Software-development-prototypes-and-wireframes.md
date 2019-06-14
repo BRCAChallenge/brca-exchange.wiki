@@ -5,6 +5,7 @@ Please address any feedback to any material in the google doc itself as a commen
 | Date          | What was prototyped           | Status | Specification  | Implementation |
 | ------------- |-------------------------------|--------|----------------|----------------|
 | May, 2019 | gnomAD Integration | In Progress | [Link](https://docs.google.com/presentation/d/1QY4zfMG0eI3a2IckTZviCeZxX0Knf0AOQbtZkj2h3rk/edit?usp=sharing) | None |
+| May-June, 2019 | BIC Notification, ClinVar Condition(s) | In Progress | [Link](https://docs.google.com/presentation/d/1CpqoXilGvnhu2Y2pLo4LkktGlStqROCpjWg13p1uM-A/edit#slide=id.p) | [Production](http://brcaexchange.org) |
 | February 19, 2019 | Help/FAQ/More Consolidation | In Progress | [Link](https://docs.google.com/presentation/d/1TCtFdY2j6MTVBwBpP_TpqL36wMxVVlzo_ZEKV1b1YOg/edit?usp=sharing) | None |
 | November 5, 2018 | Functional Assay Results | Completed | [Link](https://docs.google.com/presentation/d/1l-FIkw1Y4thqABySj1VCs3z0xGHBXDqbKeRgTIao77o/edit?usp=sharing) | [Production](http://brcaexchange.org)
 | October 16, 2018 | Updates to Expert Reviewed Portal | Complete | [Link](https://docs.google.com/presentation/d/1qWhXI7qke1PkQzwBpZhLizA8HUVwl3fySM8gkpPaolE/edit#slide=id.p) | [Production](http://brcaexchange.org) |
