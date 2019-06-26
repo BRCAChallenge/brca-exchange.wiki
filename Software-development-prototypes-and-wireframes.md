@@ -1,6 +1,6 @@
 This page will contain links to skins, prototypes and other forms of specification agreed upon by IG, EGG and / or steering committees. 
 
-The most up-to-date wireframes are listed. There might be older versions, which can be found in the [Wireframes folder](https://drive.google.com/drive/u/0/folders/10vFru5Qf8fw_m083qwqayMKPcPanEh9_) of the UX Google Drive.
+The most up-to-date wireframes are listed. There might be older versions, or work in progress wireframes, which can be found in the [Wireframes folder](https://drive.google.com/drive/u/0/folders/10vFru5Qf8fw_m083qwqayMKPcPanEh9_) of the UX Google Drive.
 
 Please address any feedback to any material in the google doc itself as a comment.
 
