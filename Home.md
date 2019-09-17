@@ -8,5 +8,5 @@ This wiki is used for communicating and coordinating BRCA Exchange software deve
 * [Presentations and Publications](https://github.com/BD2KGenomics/brca-exchange/wiki/Presentations-and-Publications) contains links to major presentations on BRCA Exchange, which include useful source material for future presentations.
 * [Release Notes](https://github.com/BD2KGenomics/brca-exchange/wiki/Release-Notes) summarizes recent software releases.
 * [Specifications and Prototypes](https://github.com/BD2KGenomics/brca-exchange/wiki/Software-development-prototypes-and-wireframes) contains pointers to wireframes and other functional specifications, their release status (if any), and what systems they may be found on (if any).
-* [Genetic Counselor Focus Group Research]() contains research plans, meeting notes, and findings from genetic counselor focus group meetings. 
+* [Genetic Counselor Focus Group Research](Genetic-Counselor-Focus-Group-Research) contains research plans, meeting notes, and findings from genetic counselor focus group meetings. 
 
