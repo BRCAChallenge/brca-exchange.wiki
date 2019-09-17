@@ -7,6 +7,6 @@ This wiki is used for communicating and coordinating BRCA Exchange software deve
 * [Known Issues](https://github.com/BD2KGenomics/brca-exchange/wiki/Known-Issues) lists major issues that are known about the site or the data, as well as recently-resolved issues.  A more comprehensive set of issues and to-do items may be found under the [Issues](https://github.com/BD2KGenomics/brca-exchange/issues) section.
 * [Presentations and Publications](https://github.com/BD2KGenomics/brca-exchange/wiki/Presentations-and-Publications) contains links to major presentations on BRCA Exchange, which include useful source material for future presentations.
 * [Release Notes](https://github.com/BD2KGenomics/brca-exchange/wiki/Release-Notes) summarizes recent software releases.
-* [Specifications and Prototypes](https://github.com/BD2KGenomics/brca-exchange/wiki/Specifications-and-prototypes) contains pointers to wireframes and other functional specifications, their release status (if any), and what systems they may be found on (if any).
+* [Specifications and Prototypes](https://github.com/BD2KGenomics/brca-exchange/wiki/Software-development-prototypes-and-wireframes) contains pointers to wireframes and other functional specifications, their release status (if any), and what systems they may be found on (if any).
 * [Genetic Counselor Focus Group Research]() contains research plans, meeting notes, and findings from genetic counselor focus group meetings. 
 
