@@ -35,16 +35,6 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
 * Update of the BIC tile to indicate that BIC is no longer actively curated
 
 
-##
-## April 2019
-### Timeline
-* Released to [beta](http://beta.brcaexchange.org) on April 24, 2019
-* Released to [production](http://brcaexchange.org) on May 1, 2019
-
-### Features
-* Updated the documentation organization
-
-
 
 ##
 ## April 2019
