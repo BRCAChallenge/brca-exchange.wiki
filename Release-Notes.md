@@ -4,6 +4,47 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * next developing software to implement the functionality prototyped, 
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
+##
+## October 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on November 4, 2019 (planned)
+* Released to [production](http://brcaexchange.org) on November 11, 2019 (planned)
+
+### Features
+* Integration of gnomAD intronic variants
+* Integration of a new, generalized back-end pipeline
+
+##
+## August 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on August 22, 2019
+* Released to [production](http://brcaexchange.org) on August 22, 2019
+
+### Features
+* Integration with gnomAD exonic and splice region variants
+* Introduction of the crowdsourcing campaign
+
+##
+## May 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on May 22, 2019
+* Released to [production](http://brcaexchange.org) on May 29, 2019
+
+### Features
+* Expanded support for previous versions of variants
+* Update of the BIC tile to indicate that BIC is no longer actively curated
+
+
+##
+## April 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on April 24, 2019
+* Released to [production](http://brcaexchange.org) on May 1, 2019
+
+### Features
+* Updated the documentation organization
+
+
 
 ##
 ## April 2019
