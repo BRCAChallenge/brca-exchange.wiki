@@ -5,10 +5,68 @@ This page describes the timing of the upcoming releases to the BRCA Exchange dat
  * finally staging a beta release, in which the software is evaluated in its accuracy at implementing the prototyped functionality.
 
 ##
+## Release 40: July 2020
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on August 5, 2020
+* Released to [production](http://brcaexchange.org) on August 12, 2020
+
+### Features
+* Introduction of structured search query links for searching PubMed and Google.
+
+##
+## Release 39: June 2020
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on July 7, 2020 
+* Released to [production](http://brcaexchange.org) on July 14, 2020
+
+### Features
+* Integration with the ClinGen Allele Registry
+
+##
+## Release 38: May 2020
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on June 1, 2020
+* Released to [production](http://brcaexchange.org) on June 8, 2020
+
+### Features
+* No user-facing features.  Data update only.
+
+##
+## Release 37: March 2020
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on April 22, 2020
+* Released to [production](http://brcaexchange.org) on April 29, 2020
+
+### Features
+* Integration of gnomAD subpopulation data and 95% Confidence Filter Allele Frequency threshold
+* Completed migration to Python 3
+
+
+##
+## Release 36: February 2020
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on March 5, 2020
+* Released to [production](http://brcaexchange.org) on March 12, 2020
+
+### Features
+* Introduction of an API endpoint for the GA4GH Variant Representation Standard (VRS) 1.0
+
+
+##
+## December 2019
+### Timeline
+* Released to [beta](http://beta.brcaexchange.org) on December 19, 2019 
+* Released to [production](http://brcaexchange.org) on January 2, 2020 
+
+### Features
+* Updated LOVD with Clinical Classification annotations
+* HGVS-compliant genomic coordinates
+
+##
 ## October 2019
 ### Timeline
-* Released to [beta](http://beta.brcaexchange.org) on November 4, 2019 (planned)
-* Released to [production](http://brcaexchange.org) on November 11, 2019 (planned)
+* Released to [beta](http://beta.brcaexchange.org) on November 6, 2019 
+* Released to [production](http://brcaexchange.org) on November 13, 2019 
 
 ### Features
 * Integration of gnomAD intronic variants
